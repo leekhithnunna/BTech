@@ -1,0 +1,3 @@
+# Original is 141 MB (over GitHub's 100 MB per-file limit).
+# A compressed copy is committed instead: xla_extension.pyd.zip (unzip in place to restore).
+projects_storage/hand-gesture-volume-control-master/env/Lib/site-packages/jaxlib/xla_extension.pyd

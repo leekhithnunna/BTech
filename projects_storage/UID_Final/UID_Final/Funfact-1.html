@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="website icon"; type="png" href="icon.png"/>
+    <link rel="website icon" type="png" href="icon.png"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>NutriFlex - Funfacts</title>
+    <style>
+        /* Universal styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    transition: all 0.3s ease;
+}
+
+/* Body */
+body {
+  background: linear-gradient(145deg, rgb(255, 252, 252), rgb(252, 252, 253));
+  height: 100vh;
+  overflow:scroll ;
+}
+
+/* Universal styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(45deg, #333, #555);
+    color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 2s ease-in-out;
+}
+
+header .title {
+    font-size: 2.5em;
+    animation: textGlow 2s infinite alternate;
+    flex: 1;
+}
+
+header .search-container {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: center;
+}
+
+header .search-container input[type="text"] {
+    padding: 8px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+header .search-container button {
+    padding: 10px 10px;
+    font-size: 22px;
+    border: none;
+    background-color: #ff5733;
+    color: #fff;
+    border-radius: 1 5px 5px 1;
+    cursor: pointer;
+}
+
+header .search-container button:hover {
+    background-color: #e04e2a;
+}
+
+header .search-container button i {
+    font-size: 18px;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+    animation: slideIn 1s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes textGlow {
+    from { text-shadow: -2px 2px 0 #000, 2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000; }
+    to { text-shadow: -2px 2px 10px #ff5733, 2px 2px 10px #ff5733, 2px -2px 10px #ff5733, -2px -2px 10px #ff5733; }
+}
+
+@keyframes gradientBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-100px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+/* Main content */
+main {
+    padding: 20px;
+    animation: slideIn 1s ease-in-out;
+}
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    margin-bottom: 20px; /* Adjust margin as needed */
+}
+.center-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Adjust as needed */
+}
+
+.center-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Or use 'cover' or 'fill' depending on your preference */
+}
+article {
+    padding: 10px; /* Adjust padding as needed */
+    background-color: #fff; /* Background color */
+    margin-bottom: 20px; /* Adjust margin as needed */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Box shadow for depth */
+}
+article p {
+    color: #151414; /* Paragraph text color */
+    margin-bottom: 20px; /* Adjust margin as needed */
+}
+/* Animations */
+@keyframes gradientBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+/* Footer */
+footer {
+    background: linear-gradient(45deg, #333, #555);
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(45deg, #ff5733, #f208cf, #0a0ef7);
+    transform: translateX(-50%);
+    animation: slideInColor 5s infinite linear;
+}
+
+footer .footer-content {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+footer .social-icons {
+    margin: 20px 0;
+}
+
+footer .social-icons a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 24px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .social-icons a:hover {
+    color: #ff5733;
+    transform: scale(1.1);
+}
+
+footer .social-icons a i {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+footer p {
+    margin: 20px 0 0;
+    font-size: 14px;
+}
+
+/* Button styles */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: #f208cf;
+    color: rgb(7, 230, 246);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+button::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    border-radius: 5px;
+    background: radial-gradient(circle, rgba(255,255,255,0.4) 20%, transparent 20%);
+    background-position: center;
+    transform: scale(10, 10);
+    opacity: 0;
+    transition: transform 0.5s, opacity 1s;
+}
+
+button:active::after {
+    transform: scale(0, 0);
+    opacity: 1;
+    transition: 0s;
+}
+
+/* Form input styles */
+input[type="text"], input[type="email"], textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #fa05b1;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 10px;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+    border-color: #0a0ef7;
+    box-shadow: 0 0 10px rgba(10, 14, 247, 0.5), inset 0 0 5px rgba(10, 14, 247, 0.5);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.service form {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.service form:hover {
+    transform: translateY(-5px);
+}
+
+/* Articles section */
+.articles {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.article {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: calc(33.33% - 20px);
+    flex-basis: 300px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.article h3 {
+    color: #333;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.article h3:hover {
+    color: #ff5733;
+}
+
+.article p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.article img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.article img:hover {
+    transform: scale(1.1);
+}
+
+/* Top right button */
+#topRightButton {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: #f208cf;
+    color: rgb(7, 230, 246);
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#topRightButton:hover {
+    background-color: #45a049;
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#topRightButton:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-100px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes textGlow {
+    from { text-shadow: -2px 2px 0 #000, 2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000; }
+    to { text-shadow: -2px 2px 10px #ff5733, 2px 2px 10px #ff5733, 2px -2px 10px #ff5733, -2px -2px 10px #ff5733; }
+}
+
+@keyframes slideInColor {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes gradientBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Footer hover effects */
+footer .social-icons a:hover {
+    color: #ff5733;
+    transform: scale(1.1);
+}
+/* Mouse effect*/
+:root {
+  --glow-rgb: 239 42 201;
+}
+.glow-point {
+  position: absolute;
+  box-shadow: 0rem 0rem 1.2rem 0.6rem rgb(var(--glow-rgb));
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  z-index: 2;
+  color: white;
+  font-size: 1rem;
+  animation-duration: 1500ms;
+  animation-fill-mode: forwards;
+  pointer-events: none;
+}
+
+@keyframes fall-1 {
+  0% {
+    transform: translate(0px, 0px) rotateX(45deg) rotateY(30deg) rotateZ(0deg) scale(0.25);
+    opacity: 0;
+  }
+  
+  5% {
+    transform: translate(10px, -10px) rotateX(45deg) rotateY(30deg) rotateZ(0deg) scale(1);
+    opacity: 1;
+  }
+  
+  100% {
+    transform: translate(25px, 200px) rotateX(180deg) rotateY(270deg) rotateZ(90deg) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes fall-2 {
+  0% {
+    transform: translate(0px, 0px) rotateX(-20deg) rotateY(10deg) scale(0.25);
+    opacity: 0;
+  }
+  
+  10% {
+    transform: translate(-10px, -5px) rotateX(-20deg) rotateY(10deg) scale(1);
+    opacity: 1;
+  }
+  
+  100% {
+    transform: translate(-10px, 160px) rotateX(-90deg) rotateY(45deg) scale(0.25);
+    opacity: 0;
+  }
+}
+
+@keyframes fall-3 {
+  0% {
+    transform: translate(0px, 0px) rotateX(0deg) rotateY(45deg) scale(0.5);
+    opacity: 0;
+  }
+  
+  15% {
+    transform: translate(7px, 5px) rotateX(0deg) rotateY(45deg) scale(1);
+    opacity: 1;
+  }
+  
+  100% {
+    transform: translate(20px, 120px) rotateX(-180deg) rotateY(-90deg) scale(0.5);
+    opacity: 0;
+  }
+}
+    </style>
+</head>
+<body>
+<!-- Header with Title and Search Bar -->
+<header>
+    <div class="title">NutriFlex - Funfacts</div>
+    <div class="search-container">
+        <input type="text" placeholder="Search...">
+        <button type="submit"><i class="fa fa-search"></i></button>
+    </div>
+</header>
+<!-- Main Content -->
+<h1>The Truth About Heart Stents</h1>
+<h4> Written By Michael Greger M.D. FACLM • May 16, 2024<br>
+    Last updated: May 16, 2024 • 5 min read</h4>
+    <img width="800" height="400" src="heart-stents.jpg" alt="Blood cell">
+    <article>
+    <p> Coronary artery disease, the number one killer of men and women, involves blockages in the blood vessels that supply the heart muscle. As discussed in my video Do Angioplasty Heart Stent Procedures Work?, low blood ﬂow can lead to a type of chest pain called angina or, if severe enough, a heart attack. Plant-based diets and lifestyle programs have been shown to help reverse these blockages by treating the cause of why our arteries are clogging up in the first place. But, for those unable or unwilling to change their diets, there are drugs that may help, as well as more invasive surgical treatments.</p>
+    </article>
+    <br>
+    <h2> What Is a Heart Stent?</h2>
+    <article>
+    <p> You may have heard of open-heart surgery, performed to try to bypass the blockage, or percutaneous coronary intervention. As discussed in my video Why Angioplasty Heart Stents Don’t Work Better, historically, the more common procedure was angioplasty, wherein a tiny balloon is inserted into a narrowed coronary artery feeding your heart to force it to open wider to improve blood flow. Then, stents came into vogue. Instead of just ballooning up the artery, how about permanently inserting a metal mesh tube to prop open the artery? Stents are typically inserted in the groin and threaded all the way up into the heart, and, while stents used to be mostly bare metal, there are now fancy new drug-eluting stents that not only force open arteries, but they also slowly release pharmaceuticals.</p>
+    </article>
+    <div class="center-image">
+        <img width="700" src="arteary.png" alt="..">
+    </div>
+    <h2> How Serious Is Having a Stent Put In?</h2>
+    <article>
+    <p> The surgical procedure carries risks—including death. In an emergency setting, while you’re actively having a heart attack, angioplasty can be lifesaving, but hundreds of thousands of these procedures are for stable coronary artery disease, for which there appears to be little or no benefits. As discussed in my video The Risks of Heart Stents, doctors appear to be killing or stroking out thousands of people a year for nothing, and that isn’t even counting the tens of thousands of silent mini-strokes caused by these procedures that may contribute to cognitive decline. Indeed, 11 to 17 percent of people who go through angioplasty or stenting come away with new brain lesions—up to one in six patients.</p>
+    </article>
+    <h2> Do Stents Work?</h2>
+    <article>
+    <p> Angioplasty and stents for non-emergency coronary artery disease are among the most common invasive procedures performed in the United States. Millions of people have gotten stents for stable coronary artery disease, yet it now appears that for such patients, angioplasty and stent placement do not actually prevent heart attacks, do not offer long-term angina pain relief, and do not improve survival. Why? Because the most dangerous plaques—the ones most vulnerable to rupture leading to a heart attack—are not the ones doctors put stents into. They often aren’t the ones that are even seen on angiogram to be obstructing blood flow.</p>
+    </article>
+    <article>
+    <p> Indeed, in 2007, we learned from the COURAGE trial that angioplasty and stents don’t reduce the risk of death or heart attack, but patients didn’t seem to get the memo. As discussed in my video Why Are Stents Still Used If They Don’t Work?, only 1 percent realize there was no mortality or heart attack benefit, perhaps because most cardiologists failed to happen to mention that fact. One can imagine that if patients actually understood all they were getting was symptomatic relief, they’d be less likely to go under the knife. Ten years later, the ORBITA trial was published, showing even the promise of symptom relief was an illusion.</p>
+    </article>
+    <h2>Are Stents Really Necessary?</h2>
+    <article>
+    <p>The implications are profound and far-reaching. First and foremost, the results showed unequivocally that there are no benefits to non-emergency angioplasty and stents for stable heart disease. Basically, patients would be risking harm for no benefit whatsoever, so it’s hard to imagine a scenario where a fully-informed patient would choose an invasive procedure for nothing.</p>
+    </article>
+    <article>
+    <p>Yet angioplasty and stent placement continue to be frequently performed for patients with non-emergency coronary artery disease, despite clear evidence that it provides minimal beneﬁt, as discussed in my video Angioplasty Heart Stent Risks vs. Benefits. For example, it does not prevent heart attacks or death, yet as many as nine out of ten patients mistakenly believed that the procedure would reduce their chances of having a heart attack.</p>
+    </article>
+    <h2>What Are the Side Effects of Heart Stents?</h2>
+    <article>
+    <p>Stent placement and the blood-thinner drugs you have to go on after the surgery can cause complications, including heart failure, stroke, and death. The risks are relatively low; there’s less than a 1 percent chance it will kill you or stroke you out. The 15 percent risk of heart attack is only if your stent clogs at a later date, which only happens about 1 percent of the time in the near-term. There is a 13 percent risk of kidney injury, due to the dyes that must be injected, but that typically heals on its own. The most serious complications—including death—only happen in about 1 in 150 cases. However, you have to multiply that by the fact that hundreds of thousands of these procedures are performed every year.</p>
+    </article>
+    <article>
+    <p>And, again, although stents appeared to offer immediate relief of angina chest pain in stable patients with coronary artery disease, they do not offer long-term angina pain relief and they didn’t actually translate into lower risk of heart attack or death. More on this in my video Do Heart Stent Procedures Work for Angina Chest Pain?.</p>
+    </article>
+    <h2>Diet After Heart Attack and Stents</h2>
+    <article>
+    <p>Should we be surprised that angioplasty and stents fail to improve prognosis? After all, neither does anything to modify the underlying disease process itself. In other words, they don’t treat the cause. As discussed in my video Heart Stents and Upcoding: How Cardiologists Game the System, even if stents helped with symptoms beyond the placebo effect, they would still just be treating the symptoms, not the disease, so it’s no wonder the disease continues to progress until the patient is disabled into death.</p>
+    </article>
+    <article>
+    <p>Thankfully, we are on the cusp of a seismic revolution in health: not another pill, procedure, or operation, but, instead, treating the underlying cause of heart disease with whole food, plant-based nutrition, the mightiest tool medicine has ever had in its toolbox.</p>
+    </article>
+    <h2>Heart-Healthy Eating</h2>
+    <article>
+    <p>The most likely reason the majority of our loved ones will die is heart disease. Atherosclerosis, or hardening of the arteries, begins in childhood, as discussed in my video How Not to Die from Heart Disease. The arteries of nearly all kids raised on the standard American diet already have fatty streaks marking the first stage of the disease—by the time they are ten years old. After that, the plaques start forming in our 20s, get worse in our 30s, and can then start killing us off. In our heart, it’s called a heart attack; in our brain, it can manifest as a stroke. So, for anyone reading this who is older than ten, the choice isn’t whether or not to eat healthfully to prevent heart disease—it’s whether or not you want to reverse the heart disease you likely already have.</p>
+    </article>
+    <article>
+    <p>Is that even possible? When researchers took people with heart disease and put them on the kind of plant-based diet followed by populations who did not get epidemic heart disease, their hope was that it might slow down the disease process or maybe even stop it. Instead, something miraculous happened. The disease actually started to reverse. It started to get better. As soon as patients stopped eating artery-clogging diets, their bodies were able to start dissolving away some of the plaque, opening up arteries without drugs and without surgery, suggesting their bodies wanted to heal all along, but just were never given the chance. That improvement in blood flow to the heart muscle itself was after just three weeks of eating healthfully.</p>
+    </article>
+    <article>
+    <p>Plant-based diets aren’t just safer and cheaper. They can work better because they let us treat the actual cause of the disease.</p>
+    </article>
+    <hr>
+    <footer>
+    <div class="footer-content">
+        <div class="social-icons">
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2024 NutriFlex and Fitness Solutions. All rights reserved.</p>
+    </div>
+</footer>
+<script>
+    let start = new Date().getTime();
+
+const originPosition = { x: 0, y: 0 };
+
+const last = {
+  starTimestamp: start,
+  starPosition: originPosition,
+  mousePosition: originPosition
+}
+
+const config = {
+  starAnimationDuration: 1500,
+  minimumTimeBetweenStars: 250,
+  minimumDistanceBetweenStars: 75,
+  glowDuration: 75,
+  maximumGlowPointSpacing: 10,
+  colors: ["249 146 253", "252 254 255"],
+  sizes: ["1.4rem", "1rem", "0.6rem"],
+  animations: ["fall-1", "fall-2", "fall-3"]
+}
+
+let count = 0;
+  
+const rand = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min,
+      selectRandom = items => items[rand(0, items.length - 1)];
+
+const withUnit = (value, unit) => `${value}${unit}`,
+      px = value => withUnit(value, "px"),
+      ms = value => withUnit(value, "ms");
+
+const calcDistance = (a, b) => {
+  const diffX = b.x - a.x,
+        diffY = b.y - a.y;
+  
+  return Math.sqrt(Math.pow(diffX, 2) + Math.pow(diffY, 2));
+}
+
+const calcElapsedTime = (start, end) => end - start;
+
+const appendElement = element => document.body.appendChild(element),
+      removeElement = (element, delay) => setTimeout(() => document.body.removeChild(element), delay);
+
+const createStar = position => {
+  const star = document.createElement("span"),
+        color = selectRandom(config.colors);
+  
+  star.className = "star fa-solid fa-sparkle";
+  
+  star.style.left = px(position.x);
+  star.style.top = px(position.y);
+  star.style.fontSize = selectRandom(config.sizes);
+  star.style.color = `rgb(${color})`;
+  star.style.textShadow = `0px 0px 1.5rem rgb(${color} / 0.5)`;
+  star.style.animationName = config.animations[count++ % 3];
+  star.style.starAnimationDuration = ms(config.starAnimationDuration);
+  
+  appendElement(star);
+
+  removeElement(star, config.starAnimationDuration);
+}
+
+const createGlowPoint = position => {
+  const glow = document.createElement("div");
+  
+  glow.className = "glow-point";
+  
+  glow.style.left = px(position.x);
+  glow.style.top = px(position.y);
+  
+  appendElement(glow)
+  
+  removeElement(glow, config.glowDuration);
+}
+
+const determinePointQuantity = distance => Math.max(
+  Math.floor(distance / config.maximumGlowPointSpacing),
+  1
+);
+
+const createGlow = (last, current) => {
+  const distance = calcDistance(last, current),
+        quantity = determinePointQuantity(distance);
+  
+  const dx = (current.x - last.x) / quantity,
+        dy = (current.y - last.y) / quantity;
+  
+  Array.from(Array(quantity)).forEach((_, index) => { 
+    const x = last.x + dx * index, 
+          y = last.y + dy * index;
+    
+    createGlowPoint({ x, y });
+  });
+}
+
+const updateLastStar = position => {
+  last.starTimestamp = new Date().getTime();
+
+  last.starPosition = position;
+}
+
+const updateLastMousePosition = position => last.mousePosition = position;
+
+const adjustLastMousePosition = position => {
+  if(last.mousePosition.x === 0 && last.mousePosition.y === 0) {
+    last.mousePosition = position;
+  }
+};
+
+const handleOnMove = e => {
+  const mousePosition = { x: e.clientX, y: e.clientY }
+  
+  adjustLastMousePosition(mousePosition);
+  
+  const now = new Date().getTime(),
+        hasMovedFarEnough = calcDistance(last.starPosition, mousePosition) >= config.minimumDistanceBetweenStars,
+        hasBeenLongEnough = calcElapsedTime(last.starTimestamp, now) > config.minimumTimeBetweenStars;
+  
+  if(hasMovedFarEnough || hasBeenLongEnough) {
+    createStar(mousePosition);
+    
+    updateLastStar(mousePosition);
+  }
+  
+  createGlow(last.mousePosition, mousePosition);
+  
+  updateLastMousePosition(mousePosition);
+}
+
+window.onmousemove = e => handleOnMove(e);
+
+window.ontouchmove = e => handleOnMove(e.touches[0]);
+
+document.body.onmouseleave = () => updateLastMousePosition(originPosition);
+  </script>
+</body>
+</html>

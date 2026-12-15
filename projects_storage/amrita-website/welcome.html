@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+    <link rel="stylesheet" href="styles.css">
+  <link rel="website icon"; type="png" href="icon.png"/>
+  <title>Welcome</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+
+    .slideshow {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+
+    .slideshow img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      animation: fade 9s infinite;
+      opacity: 0;
+    }
+
+    .slideshow img:nth-child(1) {
+      animation-delay: 0s;
+    }
+
+    .slideshow img:nth-child(2) {
+      animation-delay: 3s;
+    }
+
+    .slideshow img:nth-child(3) {
+      animation-delay: 6s;
+    }
+
+    @keyframes fade {
+      0%, 100% { opacity: 0; }
+      10%, 30% { opacity: 1; }
+      40%, 90% { opacity: 0; }
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      background-color: rgba(0, 30, 60, 0.4);
+      backdrop-filter: blur(3px);
+      padding: 30px;
+    }
+
+    .content h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+
+    .content p {
+      font-size: 20px;
+      margin-bottom: 40px;
+      max-width: 600px;
+    }
+
+    .enter-btn {
+      padding: 14px 28px;
+      font-size: 16px;
+      color: #003366;
+      background-color: #fff;
+      border: none;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+
+    .enter-btn:hover {
+      background-color: #003366;
+      color: #fff;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="slideshow">
+    <img src="slide1.jpg" alt="Slide 1">
+    <img src="slide2.jpg" alt="Slide 2">
+    <img src="slide3.jpg" alt="Slide 3">
+  </div>
+
+  <div class="content">
+    <h1>Welcome to Our Portal</h1>
+    <p>Your gateway to explore academics, admission info, galleries and more!</p>
+    <a href="index.html" class="enter-btn">Enter Site</a>
+  </div>
+
+</body>
+</html>

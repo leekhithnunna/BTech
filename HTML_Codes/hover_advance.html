@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leekhith Nunna - Resume</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    margin: 0;
+    padding: 20px;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+    transition: background 0.5s ease;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(0, 119, 204, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: -1;
+    transition: opacity 0.3s ease;
+    opacity: 0;
+  }
+
+  body:hover::before {
+    opacity: 1;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    animation: slideIn 0.8s ease-out;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .container::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 0deg, transparent, rgba(0, 119, 204, 0.1), transparent);
+    opacity: 0;
+    transition: all 0.6s ease;
+    animation: rotate 20s linear infinite;
+  }
+
+  .container:hover::before {
+    opacity: 1;
+  }
+
+  .container:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 60px rgba(0, 64, 128, 0.2);
+  }
+
+  /* Header Section */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    border-radius: 15px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 119, 204, 0.1), transparent);
+    transition: left 0.8s ease;
+  }
+
+  .header:hover::before {
+    left: 100%;
+  }
+
+  .header:hover {
+    background: linear-gradient(135deg, #f8f9ff 0%, #e6f3ff 100%);
+    transform: scale(1.02);
+    box-shadow: 0 10px 30px rgba(0, 64, 128, 0.1);
+  }
+
+  .name-info {
+    flex: 1;
+    padding-right: 30px;
+    transition: transform 0.4s ease;
+  }
+
+  .name-info:hover {
+    transform: translateX(10px);
+  }
+
+  .profile-pic {
+    position: relative;
+    transition: all 0.4s ease;
+  }
+
+  .profile-pic::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: radial-gradient(circle, rgba(0, 119, 204, 0.3) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    transition: all 0.4s ease;
+    border-radius: 50%;
+    z-index: 1;
+  }
+
+  .profile-pic:hover::before {
+    width: 180px;
+    height: 180px;
+  }
+
+  .profile-pic img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #004080;
+    transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    position: relative;
+    z-index: 2;
+  }
+
+  .profile-pic:hover img {
+    width: 140px;
+    height: 140px;
+    border-radius: 20px;
+    border-color: #0077cc;
+    box-shadow: 0 15px 40px rgba(0, 119, 204, 0.4);
+    transform: rotate(5deg) scale(1.1);
+  }
+
+  /* Advanced Typography Effects */
+  h1 {
+    font-size: 36px;
+    margin: 0 0 10px 0;
+    color: #004080;
+    font-weight: 700;
+    position: relative;
+    transition: all 0.4s ease;
+    overflow: hidden;
+  }
+
+  h1::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 119, 204, 0.3), transparent);
+    transition: left 0.6s ease;
+  }
+
+  h1::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #004080, #0077cc, #004080);
+    transition: width 0.5s ease;
+  }
+
+  h1:hover::before {
+    left: 100%;
+  }
+
+  h1:hover::after {
+    width: 100%;
+  }
+
+  h1:hover {
+    color: #0077cc;
+    text-shadow: 0 0 15px rgba(0, 119, 204, 0.5);
+    transform: translateY(-3px);
+    letter-spacing: 2px;
+  }
+
+  h2 {
+    font-size: 20px;
+    margin: 0 0 10px 0;
+    color: #555;
+    font-weight: 500;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  h2::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 64, 128, 0.1), transparent);
+    transition: left 0.8s ease;
+  }
+
+  h2:hover::before {
+    left: 100%;
+  }
+
+  h2:hover {
+    color: #004080;
+    transform: translateX(8px);
+    letter-spacing: 1px;
+  }
+
+  h3 {
+    color: #004080;
+    font-size: 24px;
+    margin: 40px 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e9ecef;
+    position: relative;
+    transition: all 0.4s ease;
+    cursor: pointer;
+  }
+
+  h3::before {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #0077cc, #004080, #0077cc);
+    transition: width 0.5s ease;
+  }
+
+  h3::after {
+    content: '→';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%) translateX(30px);
+    opacity: 0;
+    transition: all 0.4s ease;
+    color: #0077cc;
+    font-size: 24px;
+  }
+
+  h3:hover::before {
+    width: 100%;
+  }
+
+  h3:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+  }
+
+  h3:hover {
+    color: #0077cc;
+    text-shadow: 0 0 10px rgba(0, 119, 204, 0.3);
+    transform: translateX(15px);
+    padding-right: 40px;
+  }
+
+  /* Advanced Link Effects */
+  a {
+    color: #004080;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 4px 8px;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 119, 204, 0.2), transparent);
+    transition: left 0.4s ease;
+  }
+
+  a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #0077cc;
+    transition: width 0.3s ease;
+  }
+
+  a:hover::before {
+    left: 100%;
+  }
+
+  a:hover::after {
+    width: 100%;
+  }
+
+  a:hover {
+    color: #0077cc;
+    background: rgba(0, 119, 204, 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 119, 204, 0.3);
+  }
+
+  /* Paragraphs with typewriter effect */
+  p {
+    margin: 10px 0;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  p::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 119, 204, 0.05), transparent);
+    transition: left 0.6s ease;
+  }
+
+  p:hover::before {
+    left: 100%;
+  }
+
+  p:hover {
+    color: #004080;
+    transform: translateX(8px);
+    padding-left: 15px;
+    border-left: 3px solid #0077cc;
+  }
+
+  /* Advanced Table Effects */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    position: relative;
+  }
+
+  table::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 119, 204, 0.1), transparent);
+    transition: left 0.8s ease;
+    z-index: 1;
+  }
+
+  table:hover::before {
+    left: 100%;
+  }
+
+  table:hover {
+    box-shadow: 0 12px 40px rgba(0, 64, 128, 0.2);
+    transform: translateY(-5px) scale(1.02);
+  }
+
+  th {
+    background: linear-gradient(135deg, #004080, #0077cc);
+    color: white;
+    font-weight: 600;
+    padding: 15px;
+    text-align: left;
+    position: relative;
+    transition: all 0.3s ease;
+    overflow: hidden;
+  }
+
+  th::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+  }
+
+  th:hover::before {
+    left: 100%;
+  }
+
+  th:hover {
+    background: linear-gradient(135deg, #0077cc, #004080);
+    transform: scale(1.05);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  }
+
+  td {
+    padding: 15px;
+    border-bottom: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  td::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 119, 204, 0.1), transparent);
+    transition: left 0.4s ease;
+  }
+
+  tr:hover td::before {
+    left: 100%;
+  }
+
+  tr:hover {
+    background: linear-gradient(135deg, #f8f9ff, #e6f3ff);
+    transform: scale(1.02);
+    box-shadow: 0 6px 20px rgba(0, 64, 128, 0.15);
+  }
+
+  tr:hover td {
+    color: #004080;
+    font-weight: 500;
+  }
+
+  /* CGPA Cell Special Effect */
+  .cgpa-cell {
+    background: linear-gradient(135deg, #004080, #0077cc) !important;
+    color: white !important;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cgpa-cell::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s ease;
+  }
+
+  .cgpa-cell:hover::after {
+    left: 100%;
+  }
+
+  .cgpa-cell:hover {
+    animation: pulse 1s ease-in-out;
+  }
+
+  /* Advanced List Effects */
+  ul {
+    margin: 20px 0;
+    padding-left: 25px;
+  }
+
+  li {
+    margin: 12px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+  }
+
+  li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(0, 119, 204, 0.15), rgba(0, 64, 128, 0.15));
+    transition: width 0.4s ease;
+    border-radius: 8px;
+    z-index: -1;
+  }
+
+  li::after {
+    content: '→';
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%) translateX(30px);
+    opacity: 0;
+    transition: all 0.4s ease;
+    color: #0077cc;
+    font-weight: bold;
+    font-size: 18px;
+  }
+
+  li:hover::before {
+    width: 100%;
+  }
+
+  li:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+  }
+
+  li:hover {
+    color: #004080;
+    padding-left: 25px;
+    padding-right: 50px;
+    transform: translateX(10px) scale(1.02);
+    box-shadow: 0 6px 20px rgba(0, 64, 128, 0.2);
+    border-left: 5px solid #0077cc;
+  }
+
+  /* Section Advanced Effects */
+  section {
+    margin-bottom: 40px;
+    padding: 25px;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+    animation: fadeInUp 0.6s ease-out;
+    position: relative;
+    overflow: hidden;
+  }
+
+  section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 119, 204, 0.08), transparent);
+    transition: left 0.8s ease;
+    z-index: -1;
+  }
+
+  section:hover::before {
+    left: 100%;
+  }
+
+  section:hover {
+    background: linear-gradient(135deg, rgba(248, 249, 250, 0.9), rgba(233, 236, 239, 0.9));
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 10px 30px rgba(0, 64, 128, 0.15);
+    border-left: 6px solid #0077cc;
+  }
+
+  /* Strong text glow effect */
+  strong {
+    color: #004080;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 2px 4px;
+    border-radius: 4px;
+  }
+
+  strong::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: rgba(0, 119, 204, 0.2);
+    transition: width 0.3s ease;
+    border-radius: 4px;
+    z-index: -1;
+  }
+
+  strong:hover::before {
+    width: 100%;
+  }
+
+  strong:hover {
+    color: #0077cc;
+    transform: scale(1.05);
+    text-shadow: 0 0 8px rgba(0, 119, 204, 0.5);
+  }
+
+  /* Animations */
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes rotate {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.05);
+    }
+  }
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .header {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .name-info {
+      padding-right: 0;
+      margin-bottom: 20px;
+    }
+
+    .container {
+      padding: 25px;
+    }
+
+    h1 {
+      font-size: 28px;
+    }
+
+    table {
+      font-size: 14px;
+    }
+
+    th, td {
+      padding: 10px;
+    }
+
+    .profile-pic:hover img {
+      width: 130px;
+      height: 130px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="name-info">
+        <h1>Nunna Leekhith Sri Krishna</h1>
+        <h2>Computer Science - Artificial Intelligence</h2>
+        <p>Amrita School of Computing, Bengaluru (Undergraduate)</p>
+        <p>Email: <a href="mailto:leekhithnunna369@gmail.com">leekhithnunna369@gmail.com</a> | Phone: +91 – 8121691269</p>
+      </div>
+      <div class="profile-pic">
+        <img src="resume_photo.jpg" alt="Profile Picture" />
+      </div>
+    </div>
+
+    <section>
+      <h3>Career Objective</h3>
+      <p>Motivated Computer Science Engineer with a focus on Artificial Intelligence, seeking a full-time opportunity to apply machine learning, data science, and software development skills to solve real-world problems.</p>
+    </section>
+
+    <section>
+      <h3>Education</h3>
+      <table>
+        <tr>
+          <th>Degree</th>
+          <th>University/Board</th>
+          <th>Institute</th>
+          <th>Year</th>
+          <th>CGPA/%</th>
+        </tr>
+        <tr>
+          <td>B.Tech (CSE - AI)</td>
+          <td>Amrita, BLR</td>
+          <td>Amrita, BLR</td>
+          <td>2023–27</td>
+          <td class="cgpa-cell">6.42 CGPA</td>
+        </tr>
+        <tr>
+          <td>Intermediate</td>
+          <td>BIE AP</td>
+          <td>Tirumala Jr. College</td>
+          <td>2020–22</td>
+          <td>81%</td>
+        </tr>
+        <tr>
+          <td>10th Class (SSC)</td>
+          <td>AP SSC</td>
+          <td>Tirumala Proactive</td>
+          <td>2019–20</td>
+          <td>100%</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h3>Awards & Achievements</h3>
+      <ul>
+        <li>Selected for Final Round of Internal Hackathon for Smart India Hackathon 2023</li>
+        <li>Winner of TechQuizzitive'23 conducted by Amrita Bengaluru</li>
+        <li>Cleared HackerRank Skills Certification in Python and Problem Solving</li>
+        <li>Finalist in multiple coding and AI challenges at Amrita</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Technical Skills</h3>
+      <ul>
+        <li><strong>Languages:</strong> Python, C, JAVA, HTML, CSS, MySQL</li>
+        <li><strong>Technologies & Libraries:</strong> ML, NLP, OpenCV, Scikit-learn, TensorFlow (basic)</li>
+        <li><strong>Tools:</strong> Google Colab, MATLAB (basic), VS Code, Arduino IDE, Processing IDE</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Communication skills</li>
+        <li>Leadership qualities</li>
+        <li>Team management skills</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Work Experience & Projects</h3>
+      <ul>
+        <li><strong>Smart Image Cleanup Tool:</strong> AI-based Python tool to detect blurred, duplicate, and outdated photos.</li>
+        <li><strong>Gene Expression Biomarkers:</strong> Used ML to distinguish gene signatures across mosquito-borne diseases.</li>
+        <li><strong>Water Quality Monitoring:</strong> IoT-based system using pH, turbidity, and temperature sensors.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Other Activities</h3>
+      <ul>
+        <li>Organizer and volunteer for college-level workshops and hackathons</li>
+        <li>Conducted ML workshops for juniors</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Interests</h3>
+      <ul>
+        <li>AI Research</li>
+        <li>IoT Systems</li>
+        <li>Hackathons</li>
+        <li>Playing Chess</li>
+        <li>Listening to Podcasts</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

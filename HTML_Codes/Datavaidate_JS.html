@@ -1,0 +1,55 @@
+<html>
+    <head>
+        <title> Validition </title>
+        <script>
+            function validate(){
+                var uname, pwd, cpwd, email;
+                uname = document.forms["frml"].uname.value;
+                pwd = document.forms["frml"].pwd.value;
+                cpwd = document.forms["frml"].cpwd.value;
+                email = document.forms["frml"].email.value;
+                if(uname == "" || pwd == "" || cpwd == "" || email == ""){
+                    document.getElementById("out").innerHTML = "Please fill the username";
+                }
+                else if(uname.length < 8){
+                    document.getElementById("out").innerHTML = "Username must be atlest 8 characters";
+                }
+                else if(pwd.length < 6){
+                    document.getElementById("out").innerHTML = "Password must be atlest 6 characters";
+                }
+                else if(pwd != cpwd){
+                    document.getElementById("out").innerHTML = "Password and confirm password must be same";
+                }
+                else{
+                    document.getElementById("out").innerHTML = "Sucessfully logged in.";
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <form name="frml">
+            <table style="align-items: center">
+            <tr>
+                <td> Username: </td>
+                <td> <input type="text" name="uname"></td>
+            </tr>
+            <tr>
+                <td> Password: </td>
+                <td> <input type="password" name="pwd"></td>
+            </tr>
+            <tr>
+                <td> Confirm Password: </td>
+                <td> <input type="password" name="cpwd"></td>
+            </tr>  
+            <tr> 
+                <td> Email: </td>
+                <td> <input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="align-items: center"> <input type="button" onclick="validate()" name="btn" value="Submit"></td>
+            </tr>
+            </table>
+        </form>
+        <h1 id="out"></h1>
+    </body>
+</html>

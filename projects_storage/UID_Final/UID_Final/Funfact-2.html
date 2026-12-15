@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="website icon"; type="png" href="icon.png"/>
+    <link rel="website icon" type="png" href="icon.png"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>NutriFlex - Funfacts</title>
+    <style>
+        /* Universal styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    transition: all 0.3s ease;
+}
+
+/* Body */
+body {
+  background: linear-gradient(145deg, rgb(255, 252, 252), rgb(252, 252, 253));
+  height: 100vh;
+  overflow:scroll ;
+}
+
+/* Universal styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(45deg, #333, #555);
+    color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 2s ease-in-out;
+}
+
+header .title {
+    font-size: 2.5em;
+    animation: textGlow 2s infinite alternate;
+    flex: 1;
+}
+
+header .search-container {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: center;
+}
+
+header .search-container input[type="text"] {
+    padding: 8px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+header .search-container button {
+    padding: 10px 10px;
+    font-size: 22px;
+    border: none;
+    background-color: #ff5733;
+    color: #fff;
+    border-radius: 1 5px 5px 1;
+    cursor: pointer;
+}
+
+header .search-container button:hover {
+    background-color: #e04e2a;
+}
+
+header .search-container button i {
+    font-size: 18px;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+    animation: slideIn 1s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes textGlow {
+    from { text-shadow: -2px 2px 0 #000, 2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000; }
+    to { text-shadow: -2px 2px 10px #ff5733, 2px 2px 10px #ff5733, 2px -2px 10px #ff5733, -2px -2px 10px #ff5733; }
+}
+
+@keyframes gradientBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-100px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+/* Main content */
+main {
+    padding: 20px;
+    animation: slideIn 1s ease-in-out;
+}
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    margin-bottom: 20px; /* Adjust margin as needed */
+}
+.center-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Adjust as needed */
+}
+
+.center-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Or use 'cover' or 'fill' depending on your preference */
+}
+article {
+    padding: 10px; /* Adjust padding as needed */
+    background-color: #fff; /* Background color */
+    margin-bottom: 20px; /* Adjust margin as needed */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Box shadow for depth */
+}
+article p {
+    color: #151414; /* Paragraph text color */
+    margin-bottom: 20px; /* Adjust margin as needed */
+}
+/* Animations */
+@keyframes gradientBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+/* Footer */
+footer {
+    background: linear-gradient(45deg, #333, #555);
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(45deg, #ff5733, #f208cf, #0a0ef7);
+    transform: translateX(-50%);
+    animation: slideInColor 5s infinite linear;
+}
+
+footer .footer-content {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+footer .social-icons {
+    margin: 20px 0;
+}
+
+footer .social-icons a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 24px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .social-icons a:hover {
+    color: #ff5733;
+    transform: scale(1.1);
+}
+
+footer .social-icons a i {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+footer p {
+    margin: 20px 0 0;
+    font-size: 14px;
+}
+
+/* Button styles */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: #f208cf;
+    color: rgb(7, 230, 246);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+button::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    border-radius: 5px;
+    background: radial-gradient(circle, rgba(255,255,255,0.4) 20%, transparent 20%);
+    background-position: center;
+    transform: scale(10, 10);
+    opacity: 0;
+    transition: transform 0.5s, opacity 1s;
+}
+
+button:active::after {
+    transform: scale(0, 0);
+    opacity: 1;
+    transition: 0s;
+}
+
+/* Form input styles */
+input[type="text"], input[type="email"], textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #fa05b1;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 10px;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+    border-color: #0a0ef7;
+    box-shadow: 0 0 10px rgba(10, 14, 247, 0.5), inset 0 0 5px rgba(10, 14, 247, 0.5);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.service form {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.service form:hover {
+    transform: translateY(-5px);
+}
+
+/* Articles section */
+.articles {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.article {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: calc(33.33% - 20px);
+    flex-basis: 300px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.article h3 {
+    color: #333;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.article h3:hover {
+    color: #ff5733;
+}
+
+.article p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.article img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.article img:hover {
+    transform: scale(1.1);
+}
+
+/* Top right button */
+#topRightButton {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: #f208cf;
+    color: rgb(7, 230, 246);
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#topRightButton:hover {
+    background-color: #45a049;
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#topRightButton:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-100px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes textGlow {
+    from { text-shadow: -2px 2px 0 #000, 2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000; }
+    to { text-shadow: -2px 2px 10px #ff5733, 2px 2px 10px #ff5733, 2px -2px 10px #ff5733, -2px -2px 10px #ff5733; }
+}
+
+@keyframes slideInColor {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes gradientBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Footer hover effects */
+footer .social-icons a:hover {
+    color: #ff5733;
+    transform: scale(1.1);
+}
+/* Mouse effect*/
+:root {
+  --glow-rgb: 239 42 201;
+}
+.glow-point {
+  position: absolute;
+  box-shadow: 0rem 0rem 1.2rem 0.6rem rgb(var(--glow-rgb));
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  z-index: 2;
+  color: white;
+  font-size: 1rem;
+  animation-duration: 1500ms;
+  animation-fill-mode: forwards;
+  pointer-events: none;
+}
+
+@keyframes fall-1 {
+  0% {
+    transform: translate(0px, 0px) rotateX(45deg) rotateY(30deg) rotateZ(0deg) scale(0.25);
+    opacity: 0;
+  }
+  
+  5% {
+    transform: translate(10px, -10px) rotateX(45deg) rotateY(30deg) rotateZ(0deg) scale(1);
+    opacity: 1;
+  }
+  
+  100% {
+    transform: translate(25px, 200px) rotateX(180deg) rotateY(270deg) rotateZ(90deg) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes fall-2 {
+  0% {
+    transform: translate(0px, 0px) rotateX(-20deg) rotateY(10deg) scale(0.25);
+    opacity: 0;
+  }
+  
+  10% {
+    transform: translate(-10px, -5px) rotateX(-20deg) rotateY(10deg) scale(1);
+    opacity: 1;
+  }
+  
+  100% {
+    transform: translate(-10px, 160px) rotateX(-90deg) rotateY(45deg) scale(0.25);
+    opacity: 0;
+  }
+}
+
+@keyframes fall-3 {
+  0% {
+    transform: translate(0px, 0px) rotateX(0deg) rotateY(45deg) scale(0.5);
+    opacity: 0;
+  }
+  
+  15% {
+    transform: translate(7px, 5px) rotateX(0deg) rotateY(45deg) scale(1);
+    opacity: 1;
+  }
+  
+  100% {
+    transform: translate(20px, 120px) rotateX(-180deg) rotateY(-90deg) scale(0.5);
+    opacity: 0;
+  }
+}
+    </style>
+</head>
+<body>
+<!-- Header with Title and Search Bar -->
+<header>
+    <div class="title">NutriFlex - Funfacts</div>
+    <div class="search-container">
+        <input type="text" placeholder="Search...">
+        <button type="submit"><i class="fa fa-search"></i></button>
+    </div>
+</header>
+<!-- Main Content -->
+<h1>Morning Calories vs. Evening Calories </h1>
+<h4> Written By Michael Greger M.D. FACLM • April 23, 2024 <br>
+    Last updated: April 23, 2024 • 4 min read</h4>
+    <img width="800" height="400" src="7-breakfast.jpg" alt="Blood cell">
+    <article>
+    <p> Why are calories eaten in the morning less fattening than calories eaten in the evening? </p>
+    </article>
+    <article>
+        <p> One reason calories consumed in the morning are less fattening than those eaten in the evening is that more calories are burned off in the morning due to diet-induced thermogenesis. That’s the amount of energy the body takes to digest and process a meal, given off in part as waste heat. If people are given the same meal in the morning, afternoon, or night, their body uses up about 25 percent more calories to process it in the afternoon than at night and about 50 percent more calories to digest it in the morning, as you can see below and at 0:36 in my video Eat More Calories in the Morning Than the Evening. That leaves fewer net calories in the morning to be stored as fat.</p>
+        </article>
+    <article>
+    <p> Let’s put some actual numbers to it. A group of Italian researchers randomized 20 people to eat the same standardized meal at either 8:00 am or 8:00 pm and had them return a week later to do the opposite. So, each person had a chance to eat the same meal for breakfast and dinner. After every meal, the study participants were placed in a “calorimeter” contraption to precisely measure how many calories they were burning over the next three hours. As you can see below and at 1:18 in my video, the researchers calculated that the meal given in the morning took about 300 calories to digest, whereas the same meal given at night only used up about 200 calories to process. The meal was about 1,200 calories, but, when eaten in the morning, it ended up only providing about 900 calories compared to more like 1,000 calories at night. Same meal, same food, same amount of food, but effectively 100 fewer calories when consumed in the morning rather than at night. So, a calorie is not just a calorie. It depends on when we eat it. </p>
+    </article>
+    <article>
+    <p> But why do we burn more calories when eating a morning meal? Is it behavioral or biological? If you started working the graveyard shift, sleeping during the day and working all night, which meal would net you fewer calories? Would it be the “breakfast” you had at night before you went to work or the “dinner” you had in the morning before you went to bed? In other words, is it something about eating before you go to sleep that causes your body to hold onto more calories, or is it built into our circadian rhythm, where we store more calories at night regardless of what we’re doing? You don’t know until you put it to the test.</p>
+    </article>
+    <article>
+    <p>Harvard researchers randomized people to identical meals at 8:00 am versus 8:00 pm while under simulated night shifts or day shifts. Regardless of activity level or sleeping cycle, the number of calories that were burned processing the morning meals was 50 percent higher than in the evening, as you can see in the graph below and at 2:45 in my video. So, the difference is explained by chronobiology: It’s just part of our circadian rhythm to burn more meal calories in the morning. But, why? What exactly is going on? </p>
+    </article>
+    <article>
+    <p> How does it make sense for our body to waste calories in the morning when we have the whole day ahead of us? </p>
+    </article>
+    <article>
+    <p>Our body isn’t so much wasting calories as investing them. When we eat in the morning, our body bulks up our muscles with glycogen, which is the primary energy reserve our body uses to fuel our muscles, but this takes energy. In the evening, our body expects to be sleeping for much of the next 12 hours, so rather than storing blood sugar as extra glycogen in our muscles, it preferentially uses it as an energy source, which may end up meaning we burn less of our backup fuel (body fat). In the morning, however, our body expects to be running around all day, so instead of just burning off breakfast, our body continues to dip into its fat stores while we use breakfast calories to stuff our muscles full of the energy reserves we need to move around over the day. That’s where the “inefficiency” may come from. The reason it costs more calories to process a morning meal is that, instead of just burning glucose (blood sugar) directly, our body uses up energy to string glucose molecules together into chains of glycogen in our muscles, which are then just going to be broken back down into glucose later in the day. That extra assembly/disassembly step takes energy—energy that our body takes out from the meal, leaving us with fewer calories.</p>
+    </article>
+    <article>
+    <p>So, in the morning, our muscles are especially sensitive to insulin, rapidly pulling blood sugar out of our bloodstream to build up glycogen reserves. At night, though, our muscles become relatively insulin-resistant and resist the signal to take in extra blood sugar. So, does that mean you get a higher blood sugar and insulin spike in the evening compared to eating the same meal in the morning? Yes. As you can see in the graph below and at 5:02 in my video, in that 100-calorie-difference study, for example, blood sugars rose twice as high after the 8:00 pm meal compared to the same meal eaten in the morning.</p>
+    </article>
+    <article>
+    <p>So, shifting the bulk of our caloric intake towards the morning would appear to have a dual benefit—more weight loss, and better blood sugar control, as shown in the graph below and at 5:12 in my video. </p>
+    </article>
+    <article>
+    <p>If you thought dual benefits sounded good, stay tuned for triple benefits! I dive deeper into circadian rhythms. See related posts below.My last few videos (see below) focus on why science points to loading your calories towards the beginning of the day.</p>
+    </article>
+    
+    <hr>
+    <footer>
+    <div class="footer-content">
+        <div class="social-icons">
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2024 NutriFlex and Fitness Solutions. All rights reserved.</p>
+    </div>
+</footer>
+<script>
+    let start = new Date().getTime();
+
+const originPosition = { x: 0, y: 0 };
+
+const last = {
+  starTimestamp: start,
+  starPosition: originPosition,
+  mousePosition: originPosition
+}
+
+const config = {
+  starAnimationDuration: 1500,
+  minimumTimeBetweenStars: 250,
+  minimumDistanceBetweenStars: 75,
+  glowDuration: 75,
+  maximumGlowPointSpacing: 10,
+  colors: ["249 146 253", "252 254 255"],
+  sizes: ["1.4rem", "1rem", "0.6rem"],
+  animations: ["fall-1", "fall-2", "fall-3"]
+}
+
+let count = 0;
+  
+const rand = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min,
+      selectRandom = items => items[rand(0, items.length - 1)];
+
+const withUnit = (value, unit) => `${value}${unit}`,
+      px = value => withUnit(value, "px"),
+      ms = value => withUnit(value, "ms");
+
+const calcDistance = (a, b) => {
+  const diffX = b.x - a.x,
+        diffY = b.y - a.y;
+  
+  return Math.sqrt(Math.pow(diffX, 2) + Math.pow(diffY, 2));
+}
+
+const calcElapsedTime = (start, end) => end - start;
+
+const appendElement = element => document.body.appendChild(element),
+      removeElement = (element, delay) => setTimeout(() => document.body.removeChild(element), delay);
+
+const createStar = position => {
+  const star = document.createElement("span"),
+        color = selectRandom(config.colors);
+  
+  star.className = "star fa-solid fa-sparkle";
+  
+  star.style.left = px(position.x);
+  star.style.top = px(position.y);
+  star.style.fontSize = selectRandom(config.sizes);
+  star.style.color = `rgb(${color})`;
+  star.style.textShadow = `0px 0px 1.5rem rgb(${color} / 0.5)`;
+  star.style.animationName = config.animations[count++ % 3];
+  star.style.starAnimationDuration = ms(config.starAnimationDuration);
+  
+  appendElement(star);
+
+  removeElement(star, config.starAnimationDuration);
+}
+
+const createGlowPoint = position => {
+  const glow = document.createElement("div");
+  
+  glow.className = "glow-point";
+  
+  glow.style.left = px(position.x);
+  glow.style.top = px(position.y);
+  
+  appendElement(glow)
+  
+  removeElement(glow, config.glowDuration);
+}
+
+const determinePointQuantity = distance => Math.max(
+  Math.floor(distance / config.maximumGlowPointSpacing),
+  1
+);
+
+const createGlow = (last, current) => {
+  const distance = calcDistance(last, current),
+        quantity = determinePointQuantity(distance);
+  
+  const dx = (current.x - last.x) / quantity,
+        dy = (current.y - last.y) / quantity;
+  
+  Array.from(Array(quantity)).forEach((_, index) => { 
+    const x = last.x + dx * index, 
+          y = last.y + dy * index;
+    
+    createGlowPoint({ x, y });
+  });
+}
+
+const updateLastStar = position => {
+  last.starTimestamp = new Date().getTime();
+
+  last.starPosition = position;
+}
+
+const updateLastMousePosition = position => last.mousePosition = position;
+
+const adjustLastMousePosition = position => {
+  if(last.mousePosition.x === 0 && last.mousePosition.y === 0) {
+    last.mousePosition = position;
+  }
+};
+
+const handleOnMove = e => {
+  const mousePosition = { x: e.clientX, y: e.clientY }
+  
+  adjustLastMousePosition(mousePosition);
+  
+  const now = new Date().getTime(),
+        hasMovedFarEnough = calcDistance(last.starPosition, mousePosition) >= config.minimumDistanceBetweenStars,
+        hasBeenLongEnough = calcElapsedTime(last.starTimestamp, now) > config.minimumTimeBetweenStars;
+  
+  if(hasMovedFarEnough || hasBeenLongEnough) {
+    createStar(mousePosition);
+    
+    updateLastStar(mousePosition);
+  }
+  
+  createGlow(last.mousePosition, mousePosition);
+  
+  updateLastMousePosition(mousePosition);
+}
+
+window.onmousemove = e => handleOnMove(e);
+
+window.ontouchmove = e => handleOnMove(e.touches[0]);
+
+document.body.onmouseleave = () => updateLastMousePosition(originPosition);
+  </script>
+</body>
+</html>

@@ -1,0 +1,408 @@
+body{
+  margin: 0;
+  font-family: 'Baloo Chettan 2', cursive;
+}
+
+.navbar
+{
+  overflow:hidden;
+  z-index: 1;
+  background-color:bisque;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  font-size: 50px;
+  
+}
+
+.logo
+{
+  float: right;
+  height: 50px;
+  width: 50px;
+}
+
+.navbar a
+{
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 10px 40px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+
+.cool-link::after
+{
+    content: '';
+    display: block;
+    width: 0;
+    height: 3px;
+    background: coral;
+    transition: width .3s;
+}
+
+.cool-link:hover::after
+{
+    width: 100%;
+    transition: width .3s;
+}
+
+.link::after
+{
+    content: '';
+    display: block;
+    width: 0;
+    height: 5px;
+    background: coral;
+    transition: width .3s;
+}
+
+.link:hover::after
+{
+    width: 100%;
+    transition: width .3s;
+}
+
+.section{
+    padding: 2rem 9%;
+}
+
+.homepage{
+    display: flex;
+    flex-wrap: wrap;
+    gap:1.5rem;
+    min-height: 100vh;
+    align-items: center;
+    background: url("food/home-bg.jpg") no-repeat; 
+    
+  
+    background-size: cover;
+    background-position: center;
+}
+
+.homepage .content{
+    flex: 1 1 40rem;
+    padding-top: 6.5rem;
+  
+}
+
+.homepage .picture{
+    flex: 1 1 40rem;
+}
+
+.homepage .picture img{
+    float: right;
+    width:80%;
+    padding:1rem;
+    animation:float 3s linear infinite;
+}
+
+@keyframes float
+{
+    0%, 100%
+    {
+      transform: translateY(0rem);
+    }
+    50%
+    {
+      transform: translateY(3rem);
+    }
+}
+
+.homepage .content h3
+{
+    margin-top: 50px;
+    margin-left: 250px;
+    font-size: 3rem;
+    color:#333;
+}
+  
+.homepage .content p
+{
+    margin-left:250px;
+    font-size: 1.5rem;
+    color:#666;
+    padding:1rem 0;
+}
+
+.btn
+{
+    display: inline-block;
+    padding:.5rem 2rem;
+    border:.2rem solid red;
+    color:red;
+    cursor: pointer;
+    font-size: 1.5rem;
+    border-radius: .5rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+    margin-top: 5px;
+    margin-left: 250px;
+}
+  
+.btn::before
+{
+    content: '';
+    position: absolute;
+    top:0; right: 0;
+    width:0%;
+    height:100%;
+    background:red;
+    transition: .3s linear;
+    z-index: -1;
+}
+  
+.btn:hover::before
+{
+    width:100%;
+    left: 0;
+}
+  
+.btn:hover
+{
+    color:#fff;
+}
+
+
+.heading
+{
+    text-align: center;
+    font-size: 3.5rem;
+    padding:1rem;
+    color:#666
+}
+
+.heading span
+{
+  color:red;
+}
+
+
+.speciality .box-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap:1.5rem;
+  justify-content:space-around;
+  align-items: center;
+}
+
+.speciality .box-container .box{
+  flex:1 1 350px;
+  float: left;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+  border:.1rem solid rgba(0,0,0,.3);
+  cursor: pointer;
+  border-radius: .5rem;
+}
+
+.speciality .box-container .box .pic{
+  height:100%;
+  width:100%;
+  object-fit: cover;
+  position: absolute;
+  top:-100%; left:0;
+}
+
+.speciality .box-container .box .content{
+  text-align: center;
+  background:#fff;
+  padding:2rem;
+}
+
+.speciality .box-container .box .content img{
+  margin:1.5rem 0;
+}
+
+.speciality .box-container .box .content h3{
+  font-size: 2.5rem;
+  color:#333;
+}
+
+.speciality .box-container .box .content p{
+  font-size: 1.6rem;
+  color:#666;
+  padding:1rem 0;
+}
+
+.speciality .box-container .box:hover .pic{
+  top:0;
+}
+
+.speciality .box-container .box:hover .content{
+  transform: translateY(100%);
+}
+
+.review .box-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap:1.5rem;
+}
+
+.review .box-container .box{
+  text-align: center;
+  padding:2rem;
+  border:1rem solid #fff;
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.3);
+  border-radius: .5rem;
+  flex:1 1 8rem;
+  background:#333;
+  margin-top: 1rem;
+}
+
+.review .box-container .box img{
+  height:12rem;
+  width:12rem;
+  border-radius: 50%;
+  border:1rem solid #fff;
+  margin-top: -1rem;
+  object-fit: cover;
+}
+
+.review .box-container .box h3{
+  font-size: 2.5rem;
+  color:#fff;
+  padding:.5rem 0;
+}
+
+.review .box-container .box .stars i{
+  font-size: 2rem;
+  color:red;
+  padding:.5rem 0;
+}
+
+.review .box-container .box p{
+  font-size: 1.5rem;
+  color:#eee;
+  padding:1rem 0;
+}
+
+.steps{
+    display: flex;
+    flex-wrap: wrap;
+    gap:1.5rem;
+    padding:1rem;
+  }
+  
+  .steps .box{
+    flex:1 1 10rem;
+    padding:1rem;
+    text-align: center;
+  }
+  
+  .steps .box img{
+    border-radius: 50%;
+    border:1rem solid #fff;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+    transition: transform 1.5s;
+  }
+
+  .steps .box img:hover
+  {
+    transform:scale(1.05);
+  }
+  
+  .steps .box h3{
+    font-size: 1.5rem;
+    color:#333;
+    padding:1rem;
+  }
+
+
+  .container2
+{
+    margin: auto;
+}
+
+.row1{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+  .footer
+{
+    box-sizing: border-box;
+   color:cadetblue;
+   background-color: black;
+   padding: 70px 0;
+}
+
+
+
+.footer-col
+{  
+  
+    width: 20%;
+    padding:0 2.5%;
+
+}
+
+.footer-col h4{
+    color:rgb(59, 101, 102);
+    padding-bottom: 1.5rem;
+    position: relative;
+    font-size: 1.5rem;
+
+}
+
+.footer-col h4::before{
+    content:"";
+    position: absolute;
+    left: 0;
+    bottom: 20px;
+    background-color: cadetblue;
+    height:2px;
+    box-sizing: border-box;
+    width:50px;
+}
+
+.footer-col ul{
+    list-style: none;
+}
+
+.footer-col ul li a
+{
+    color:cadetblue;
+    transition: all 0.3s ease ;
+
+}
+
+.footer-col ul li a:hover{
+    color: rgb(41, 79, 80);
+    padding-left: 10px;
+}
+
+.footer-col .social-links a
+{
+   display: inline-block;
+    height:40px;
+    width:40px;
+    background-color: cadetblue;
+    color:blanchedalmond;
+    border-radius: 50%;
+    text-align:center;
+    margin: 0 10px 10px 0;   
+}
+
+.footer-col .social-links i{
+
+    line-height: 40px;
+    text-align:center;
+    transition: all 0.5s ease;
+}
+
+
+.footer-col .social-links a:hover{
+
+    color:cadetblue;
+    background-color: blanchedalmond;
+}
+i
+{
+    font-size: 1.5rem;
+}

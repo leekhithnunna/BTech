@@ -1,0 +1,208 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-image: url('recipe images/360_F_136738782_T1d3HhAfP4gz4I23L7poLxPjoThPHqHb.jpg');
+    background-size: 1500px;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+.recipe-hero {
+    width: 100%; /* Adjust based on your design preference */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 20px 0;
+}
+
+
+.recipe-container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12), 0 6px 6px rgba(0,0,0,0.15);
+    width: 90%;
+    max-width: 650px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.recipe-container:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.18), 0 8px 8px rgba(0,0,0,0.2);
+}
+
+h1, h2 {
+    color: #34495e;
+}
+
+h1 {
+    font-size: 2.25rem;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+.description, .time-info, .nutrition-table {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #34495e;
+    background: linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(233,242,255,1) 100%);
+    padding: 15px;
+    border-left: 4px solid #3498db;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.time-info div {
+    margin-bottom: 5px;
+}
+
+.nutrition-table {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.nutrition-table th, .nutrition-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.chart-container {
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+    margin: 30px auto;
+    padding: 10px;
+    background: #ecf0f1;
+    border-radius: 8px;
+    box-shadow: inset 0 0 10px #ccc;
+}
+
+canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.ingredients-list, .procedure-list {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+li:hover {
+    color: #3498db;
+    cursor: pointer;
+    transition: color 0.3s ease-in-out;
+}
+
+
+
+
+
+
+.tomato {
+    width: 400px;
+    height: 400px;
+    background: url('image-removebg-preview.png') no-repeat center center;
+    background-size: contain;
+    position: absolute;
+    top: 70%;
+    left: 10%;
+    transform: translate(-50%, -50%);
+    animation: bounceShrink 3s infinite;
+  }
+
+  @keyframes bounceShrink {
+    0%, 100% {
+      transform: translate(-50%, -50%) scale(1);
+    }
+    25% {
+      transform: translate(-50%, -150%) scale(0.8);
+    }
+    50% {
+      transform: translate(-50%, -50%) scale(1.2);
+    }
+    75% {
+      transform: translate(-50%, -100%) scale(1);
+    }
+  }
+
+
+
+
+
+
+  .strawberry {
+    width: 300px;
+    height: 300px;
+    background: url('2046-removebg-preview.png') no-repeat center center;
+    background-size: contain;
+    position: absolute;
+    left: 80%;
+    transform-origin: top center;
+    animation: swing 2s infinite ease-in-out;
+  }
+
+  @keyframes swing {
+    0%, 100% {
+      transform: rotate(0deg);
+    }
+    25% {
+      transform: rotate(15deg);
+    }
+    75% {
+      transform: rotate(-15deg);
+    }
+  }
+
+
+
+
+
+
+
+  .orange {
+    width: 350px;
+    height: 350px;
+    background: url('cute-orange-cartoon-character-free-vector-removebg-preview.png') no-repeat center center;
+    background-size: contain;
+    position: absolute;
+    animation: rotate 4s infinite linear;
+    right: 75%;
+    top: 1500px;
+  }
+
+  @keyframes rotate {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .nice-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .nice-button:hover {
+    background-color: #2980b9;
+  }
+  

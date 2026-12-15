@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>NutriFlex</title>
+  </head>
+  <body>
+    <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigation Bar with Search Box | CodingStella</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Unicons CSS -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+   <script >
+     const nav = document.querySelector(".nav"),
+  searchIcon = document.querySelector("#searchIcon"),
+  navOpenBtn = document.querySelector(".navOpenBtn"),
+  navCloseBtn = document.querySelector(".navCloseBtn");
+
+searchIcon.addEventListener("click", () => {
+  nav.classList.toggle("openSearch");
+  nav.classList.remove("openNav");
+  if (nav.classList.contains("openSearch")) {
+    return searchIcon.classList.replace("uil-search", "uil-times");
+  }
+  searchIcon.classList.replace("uil-times", "uil-search");
+});
+
+navOpenBtn.addEventListener("click", () => {
+  nav.classList.add("openNav");
+  nav.classList.remove("openSearch");
+  searchIcon.classList.replace("uil-times", "uil-search");
+});
+navCloseBtn.addEventListener("click", () => {
+  nav.classList.remove("openNav");
+});
+   </script>
+  </head>
+ 
+<br><br><br><br>
+    <section class="section__container">
+      <h2>ABOUT</h2>
+      <h1>Our Team</h1>
+      <div class="section__grid">
+        <div class="section__card">
+          <span><i class="ri-double-quotes-l"></i></span>
+          
+          <img src="rajesh.jpg" alt="user" />
+          <h5>Rajesh Boini</h5>
+          <h6>Developers</h6>
+        </div>
+        <div class="section__card">
+          <span><i class="ri-double-quotes-l"></i></span>
+         
+          <img src="leekith.jpg" alt="user" />
+          <h5>Leekith Nunna</h5>
+          <h6>Developers</h6>
+        </div>
+        <div class="section__card">
+          <span><i class="ri-double-quotes-l"></i></span>
+          
+          <img src="mani.jpg" alt="user" />
+          <h5>Mani Vignesh</h5>
+          <h6>Developers</h6>
+        </div>
+        <div class="section__card">
+          <span><i class="ri-double-quotes-l"></i></span>
+          
+          <img src="niketan.jpg" alt="user" />
+          <h5>Shri Niketan</h5>
+          <h6>Developers</h6>
+        </div>
+      </div>
+    </section>
+
+    <a href="..\home.html" class="nice-button">Go Back</a>
+
+  </body>
+</html>

@@ -1,0 +1,165 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "FirstObj",
+      "mainClass": "FirstObj",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "SumArray",
+      "mainClass": "SumArray",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "AvgArray",
+      "mainClass": "AvgArray",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "IndexArray",
+      "mainClass": "IndexArray",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "RemoveArray",
+      "mainClass": "RemoveArray",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "DeleteList",
+      "mainClass": "DeleteList",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "SumProduct",
+      "mainClass": "SumProduct",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "MaxMin",
+      "mainClass": "MaxMin",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "RemoveDuplicates",
+      "mainClass": "RemoveDuplicates",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "FirstLast",
+      "mainClass": "FirstLast",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "EvenOdd",
+      "mainClass": "EvenOdd",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "TripleSum",
+      "mainClass": "TripleSum",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "CheckCondition",
+      "mainClass": "CheckCondition",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "SumTwoNumbers",
+      "mainClass": "SumTwoNumbers",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "TriangleDemo",
+      "mainClass": "TriangleDemo",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    },
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "CustomerDemo",
+      "mainClass": "CustomerDemo",
+      "buildTarget": "file:/C:/Users/leekh/Downloads/CODING/Scala_codes/.scala-build/?id=Scala_codes_5a57078e9d",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    }
+  ]
+}

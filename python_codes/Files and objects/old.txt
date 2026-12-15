@@ -1,0 +1,5 @@
+1. You are curious and engaged in learning and understanding programming concepts, particularly in Python.
+2. You've been working with fundamental concepts like functions, user input, and basic arithmetic operations.
+3. You are keen on correcting and improving your code to ensure it works as intended.
+4. You understand the importance of modular code, as evidenced by your use of an external file (`input.py`) to separate input logic from other code.
+5. You ask clear and specific questions, which is crucial for effective learning and problem-solving in programming.

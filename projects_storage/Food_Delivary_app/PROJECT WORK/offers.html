@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" type="text/css" href="index.css">
+    <link rel="stylesheet" type="text/css" href="s.css">
+    <link rel="stylesheet" type="text/css" href="t.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/4040f5f08c.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="text/css" href="footer.css">  
+    <style>
+        .offers{
+            width: 100%;
+            align-items: center;
+        }
+        .offer1{
+            float: left;
+        width: 23%;
+        padding: 10px;
+        height: 150px;
+        background-color: powderblue;
+        color: darkgreen;
+        align-items: center;
+        }
+        body{
+            background-color: #7ce4ab;
+        }
+        img{
+            width: 28%
+        }
+        .ad{
+            width: 100%;
+        }
+        .ads{
+            width: 49%;
+            float: left;
+        }
+        .burger {
+            width: 100%;
+            margin: auto;
+            padding: 50px;
+        }
+        .burgerfood  {
+            margin: auto;
+            padding-top: 25px;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            float: left;
+            width: 30%;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            align-content: center;
+            background-color: darkgrey;
+        }
+        .burgerinfo {
+            padding-left: 50px;
+        }
+        .burgerinfo button {
+            color: white;
+            background-color: green;
+            margin-left: 200px;
+        }
+        .burger h1{
+            font-size: 75px;
+        }
+        .pizza {
+            width: 100%;
+            margin: auto;
+            padding: 50px;
+        }
+        .pizzafood {
+            margin: auto;
+            padding-top: 25px;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            float: left;
+            width: 30%;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            align-content: center;
+            background-color: darkgrey;
+        }
+        .pizzainfo{
+            padding-left: 50px;
+        }
+        .pizza h1{
+            font-size: 75px;
+        }
+        .pizzainfo button{
+            color: white;
+            background-color: green;
+            margin-left: 200px;
+        }
+        .pasta {
+            width: 100%;
+            margin: auto;
+            padding: 50px;
+        }
+        .pastafood {
+            margin: auto;
+            padding-top: 25px;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            float: left;
+            width: 30%;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            align-content: center;
+            background-color: darkgrey;
+        }
+        .pastainfo{
+            padding-left: 50px;
+        }
+        .pasta h1{
+            font-size: 75px;
+        }
+        .pastainfo button{
+            color: white;
+            background-color: green;
+            margin-left: 200px;
+        }
+    </style>
+    <script>
+        // Set the date we're counting down to
+        var countDownDate = new Date("july 10, 2021 15:37:25").getTime();
+        
+        // Update the count down every 1 second
+        var x = setInterval(function() {
+        
+          // Get today's date and time
+          var now = new Date().getTime();
+            
+          // Find the distance between now and the count down date
+          var distance = countDownDate - now;
+            
+          // Time calculations for days, hours, minutes and seconds
+          var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+          var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+          var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+          var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+          // Output the result in an element with id="demo"
+          document.getElementById("specialoffer").innerHTML = days + "d " + hours + "h "
+          + minutes + "m " + seconds + "s ";
+            
+          // If the count down is over, write some text 
+          if (distance < 0) {
+            clearInterval(x);
+            document.getElementById("specialoffer").innerHTML = "EXPIRED";
+          }
+        }, 1000);
+        </script>
+    </head>
+    <body>
+        <div class="navbar">
+
+            <a href="index.html" class="cool-link"><i class="fa fa-home"></i>HOME</a>
+            <a href="menu.html" class="cool-link"><i class="fa fa-bars"></i>MENU</a>
+            <a href="offers.html" class="cool-link"><i class="fa fa-percentage"></i>OFFERS</a>
+            <a href="about.html" class="cool-link"><i class="fa fa-life-ring"></i>ABOUT US</a>
+            <a href="order.html" class="cool-link"><i class="fa fa-shopping-cart"></i>CART</a>
+            <a href="location.html" class="cool-link"><i class="fas fa-map-marker-alt"></i>LOCATION</a>
+      
+          </div>
+        <br><br><br><br>
+        <div class="offers" style="background-color: blue;">
+            <div class="offer1" style><span style="font-size: 30px;padding: 25px;color: darkred;" align="center"> SPECIAL WEEKEND &nbsp;&nbsp; OFFER 60% OFF</span> <h1><b>3<sup>th</sup>-10<sup>th</sup>july</b></h1></div>
+            <div class="offer1"><img src="4.jpeg" style="width: 100%; margin: auto; height: 150px;"></div>
+            <div class="offer1"><h3 align="center"><i>Big Deals </i> </h3><br><br>
+                <span style="font-size: 30px;" align="center"><b>BUY 2 GET 1 FREE</b></span><br><br> <span align="center">&More Deals</span>
+            </div>
+            <div class="offer1" ><h4 align="center">Offer ends </h4><br><br>
+                <b><p id="specialoffer" style="font-size: 30px;color: purple;" align="center"></p></b><br><br>
+                <button type="submit" align="center"><span style="background-color: pink;">SHOP NOW</span></button>
+            </div>
+        </div>
+        <br><br><br><br>
+        <div class="burger">
+            <h1>SPECIAL OFFERS ON BURGERS</h1>
+            <div class="burgerfood">
+                <center><img src="ff/BURGER'S/cheese meltdown.jpg"></center>
+                <div class="burgerinfo">
+                    <center><h2>FLASH 35%DISCOUNT</h2>
+                        <P>CHEESE MELTDOWN BURGER</P>
+                        <p>PRICE:<strike>200</strike>130</p></center>
+                        <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                </div>
+            </div>
+            <div class="burgerfood">
+                <center><img src="ff/BURGER'S/Crispy Veg burger.jpg"></center>
+                <div class="burgerinfo">
+                    <center><h2>FLASH 25%DISCOUNT</h2>
+                        <P>CRISPY VEG BURGER</P>
+                        <p>PRICE:<strike>150</strike>105</p></center>
+                        <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                </div>
+            </div>
+            <div class="burgerfood">
+                <center><img src="ff/BURGER'S/crispy veg double party.jpg"></center>
+                <div class="burgerinfo">
+                    <center><h2>FLASH 30%DISCOUNT</h2>
+                        <P>CRISPY VEG DOUBLE PARTY</P>
+                        <p>PRICE:<strike>160</strike>112</p></center>
+                        <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                </div>
+            </div>
+            <div class="burgerfood">
+                <center><img src="ff/BURGER'S/fiery chicken burger.jpg"></center>
+                <div class="burgerinfo">
+                    <center><h2>FLASH 15%DISCOUNT</h2>
+                        <P>FIERY CHICKEN BURGER</P>
+                        <p>PRICE:<strike>120</strike>102</p></center>
+                        <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                </div>
+            </div>
+            <div class="burgerfood">
+                <center><img src="ff/BURGER'S/King Egg burger.jpg"></center>
+                <div class="burgerinfo">
+                   <center> <h2>FLASH 20%DISCOUNT</h2>
+                    <P>KING EGG BURGER</P>
+                    <p>PRICE:<strike>150</strike>120</p></center>
+                    <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                </div>
+            </div>
+            <div class="burgerfood">
+                <center><img src="ff/BURGER'S/lite whopper jr chicken with cheese.jpg"></center>
+                <div class="burgerinfo">
+                    <center><h2>FLASH 15%DISCOUNT</h2>
+                        <P>LITE WHOPPER JR CHICKEN WITH CHEESE </P>
+                        <p>PRICE:<strike>140</strike>119</p></center>
+                        <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                </div>
+            </div>
+            <div class="burgerfood">
+                <center><img src="ff/BURGER'S/lite whopper jr veg with cheese.jpg"></center>
+                <div class="burgerinfo">
+                   <center> <h2>FLASH 25%DISCOUNT</h2>
+                    <P>LITE WHOPPER JR VEG WITH CHEESE BURGER</P>
+                    <p>PRICE:<strike>160</strike>120</p></center>
+                    <button type="submit" id="submit" onclick="addtocart()"> ADD TO CART</button>
+                </div>
+            </div>
+            <div class="burgerfood">
+                <center><img src="ff/BURGER'S/paneer overload burger.jpg"></center>
+                <div class="burgerinfo">
+                    <center><h2>FLASH 20%DISCOUNT</h2>
+                        <P>PANEER OVERLOAD  BURGER</P>
+                        <p>PRICE:<strike>200</strike>160</p></center>
+                        <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                </div>
+            </div>
+            <div class="burgerfood">
+                <center><img src="ff/BURGER'S/veg wooper jk lite.jpg"></center>
+                <div class="burgerinfo">
+                    <center><h2>FLASH 20%DISCOUNT</h2>
+                        <P>VEG WOOPER JK LITE  BURGER</P>
+                        <p>PRICE:<strike>200</strike>160</p></center>
+                        <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                </div>
+            </div>
+        </div>
+        <br><br>
+        <div style="margin: 10px;">
+            <div class="pizza">
+                <h1>SPECIAL OFFERS ON PIZZAS</h1>
+                <div class="pizzafood">
+                    <center><img src="ff/pizza's/cheese & corn.jpg"></center>
+                    <div class="pizzainfo">
+                        <center><h2>FLASH 35%DISCOUNT</h2>
+                            <P>CHEESE AND CORN PIZZA</P>
+                            <p>PRICE:<strike>200</strike>130</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pizzafood">
+                    <center><img src="ff/pizza's/chicken sausage.jpg"></center>
+                    <div class="pizzainfo">
+                        <center><h2>FLASH 30%DISCOUNT</h2>
+                            <P>CHICKEN SAUSAGE PIZZA</P>
+                            <p>PRICE:<strike>200</strike>140</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pizzafood">
+                    <center><img src="ff/pizza's/chicken supreme.jpg"></center>
+                    <div class="pizzainfo">
+                        <center><h2>FLASH 30%DISCOUNT</h2>
+                            <P>CHICKEN SUOREME PIZZA</P>
+                            <p>PRICE:<strike>150</strike>105</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pizzafood">
+                    <center><img src="ff/pizza's/chicken tikka supreme.jpg"></center>
+                    <div class="pizzainfo">
+                        <center><h2>FLASH 25%DISCOUNT</h2>
+                            <P>CHICKEN TIKKA SUPREME PIZZA</P>
+                            <p>PRICE:<strike>160</strike>120</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pizzafood">
+                    <center><img src="ff/pizza's/chicken tikka.jpg"></center>
+                    <div class="pizzainfo">
+                        <center><h2>FLASH 15%DISCOUNT</h2>
+                            <P>CHICKEN TIKKA PIZZA</P>
+                            <p>PRICE:<strike>140</strike>119</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pizzafood">
+                    <center><img src="ff/pizza's/chicken-n-corn-delight.jpg"></center>
+                    <div class="pizzainfo">
+                        <center><h2>FLASH 20%DISCOUNT</h2>
+                            <P>CHICKEN-N-CORN-DELIGHT PIZZA</P>
+                            <p>PRICE:<strike>160</strike>128</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pizzafood">
+                    <center><img src="ff/pizza's/chicken-pepper-crunch.jpg"></center>
+                    <div class="pizzainfo">
+                        <center><h2>FLASH 30%DISCOUNT</h2>
+                            <P> CHICKEN-PEPPER-CRUNCH PIZZA</P>
+                            <p>PRICE:<strike>200</strike>140</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pizzafood">
+                    <center><img src="ff/pizza's/chicken-pepperoni.jpg"></center>
+                    <div class="pizzainfo">
+                        <center><h2>FLASH 25%DISCOUNT</h2>
+                            <P>CHICKEN-PEPPERONI- PIZZA</P>
+                            <p>PRICE:<strike>200</strike>150</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pizzafood">
+                    <center><img src="ff/pizza's/country-feast.jpg"></center>
+                    <div class="pizzainfo">
+                        <center><h2>FLASH 20%DISCOUNT</h2>
+                            <P>COUNTRY-FEAST PIZZA</P>
+                            <p>PRICE:<strike>200</strike>150</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br><br>
+        <div style="margin: 10px;">
+            <div class="pasta">
+                <h1>SPECIAL OFFERS ON PASTAS</h1>
+                <div class="pastafood">
+                    <center><img src="ff/PASTA'S/pasta1.jpg"></center>
+                    <div class="pastainfo">
+                        <center><h2>FLASH 35%DISCOUNT</h2>
+                            <P>CHEESE AND CORN PASTA</P>
+                            <p>PRICE:<strike>200</strike>130</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pastafood">
+                    <center><img src="ff/PASTA'S/pasta2.jpg"></center>
+                    <div class="pastainfo">
+                        <center><h2>FLASH 30%DISCOUNT</h2>
+                            <P>CHICKEN SAUSAGE PASTA</P>
+                            <p>PRICE:<strike>200</strike>140</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pastafood">
+                    <center><img src="ff/PASTA'S/pasta3.jpg"></center>
+                    <div class="pastainfo">
+                        <center><h2>FLASH 30%DISCOUNT</h2>
+                            <P>CHICKEN SUOREME PASTA</P>
+                            <p>PRICE:<strike>150</strike>105</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pastafood">
+                    <center><img src="ff/PASTA'S/pasta4.jpg"></center>
+                    <div class="pastainfo">
+                        <center><h2>FLASH 25%DISCOUNT</h2>
+                            <P>CHICKEN TIKKA SUPREME PASTA</P>
+                            <p>PRICE:<strike>160</strike>120</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pastafood">
+                    <center><img src="ff/PASTA'S/pasta5.jpg"></center>
+                    <div class="pastainfo">
+                        <center><h2>FLASH 15%DISCOUNT</h2>
+                            <P>CHICKEN TIKKA PASTA</P>
+                            <p>PRICE:<strike>140</strike>119</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pastafood">
+                    <center><img src="ff/PASTA'S/pasta6.jpg"></center>
+                    <div class="pastainfo">
+                        <center><h2>FLASH 20%DISCOUNT</h2>
+                            <P>CHICKEN-N-CORN-DELIGHT PASTA</P>
+                            <p>PRICE:<strike>160</strike>128</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pastafood">
+                    <center><img src="ff/PASTA'S/pasta7.jpg"></center>
+                    <div class="pastainfo">
+                        <center><h2>FLASH 30%DISCOUNT</h2>
+                            <P> CHICKEN-PEPPER-CRUNCH PASTA</P>
+                            <p>PRICE:<strike>200</strike>140</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pastafood">
+                    <center><img src="ff/PASTA'S/pasta8.jpg"></center>
+                    <div class="pastainfo">
+                        <center><h2>FLASH 25%DISCOUNT</h2>
+                            <P>CHICKEN-PEPPERONI- PASTA</P>
+                            <p>PRICE:<strike>200</strike>150</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="pastafood">
+                    <center><img src="ff/PASTA'S/pasta9.jpg"></center>
+                    <div class="pastainfo">
+                        <center><h2>FLASH 20%DISCOUNT</h2>
+                            <P>COUNTRY-FEAST PASTA</P>
+                            <p>PRICE:<strike>200</strike>160</p></center>
+                            <button type="submit" id="submit" onclick="addtocart()">ADD TO CART</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            function addtocart() {
+                document.getElementById(submit).innerHTML=alert(" your item is added to cart");
+            }
+        </script>
+        
+        
+    </body>
+</html>

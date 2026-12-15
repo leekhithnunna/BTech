@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sign - Up</title>
+    <link rel="website icon"; type="png" href="doumble.png"/>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url("https://static.toiimg.com/photo/101338977.cms");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .form-tag{
+            flex-grow: 1;
+        }
+        .center{
+            width: 350px;
+            height: 450px;
+            box-shadow: -5px 5px 10px 0px rgba(0,0,0,0.2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            border-radius: 5px;
+            backdrop-filter: blur(20px);
+        }
+        h1{
+            margin-top: 30px;
+            width: 50%;
+        }
+        input{
+            width: 80%;
+            height: 14%;
+            background: none;
+            margin-top: 10px;
+            border: none;
+            border-bottom: solid 1px black;
+            font-size: 15px;
+            padding-left: 10px;
+            outline: none;
+        }
+        .submit-button{
+            width: 120px;
+            height: 35px;
+            margin-top: 10px;
+            font-size: 15px;
+            border-radius: 10px;
+            background-color: #fff000;
+        }
+        .login-with{
+            width:100%;
+            margin: 20px;
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .btn{
+            margin-top: 10px;
+            width: 130px;
+            height: 35px;
+            margin-top: 10px;
+            font-size: 15px;
+            border-radius: 10px;
+        }
+        .fb{
+            background-color: #0866FF;
+            color: white;
+        }
+        .ggl{
+            background-color: #EA4335;
+            color: white;
+        }
+        @media (max-width: 800px){
+            .center{
+                width: 350px;
+                height: 450px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="center">
+        <h1> SIGN-UP</h1>
+        <form class="form-tag" action="assig.html"/>
+
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Last Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Password" required>
+        <input type="password" placeholder="Re-Password" required>
+        <button class="submit-button" type="submit">Submit</button>
+    </forms>
+        <div class="login-with">
+            <button class="btn ggl">Login with Gmail</button>
+            <button class="btn fb">Login with Facebook</button>
+        </div>
+    </div>
+</body>
+</html>

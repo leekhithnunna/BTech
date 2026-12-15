@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home - Dashboard</title>
+  <link rel="website icon"; type="png" href="top.png"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to top left, rgba(255, 255, 255, 0.85), rgba(220, 220, 220, 0.85)),
+              url('index_bg.png') center/cover no-repeat;
+  background-attachment: fixed;
+  color: #1a1a1a;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  animation: bgZoom 20s ease-in-out infinite;
+}
+
+    @keyframes bgZoom {
+      0%, 100% { background-size: 100% 100%; }
+      50% { background-size: 105% 105%; }
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      border-radius: 24px;
+      padding: 40px 50px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(16px);
+      text-align: center;
+      animation: fadeSlideUp 1s ease forwards;
+      transform: translateY(40px);
+      opacity: 0;
+      max-width: 600px;
+      width: 90%;
+    }
+
+    @keyframes fadeSlideUp {
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .container h1 {
+      font-size: 2.8rem;
+      color: #111;
+      margin-bottom: 10px;
+      transition: color 0.3s ease;
+    }
+
+    .container h1:hover {
+      color: #5a67d8;
+    }
+
+    .container p {
+      font-size: 1.15rem;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    .info-block {
+      margin-top: 20px;
+      background-color: rgba(255, 255, 255, 0.15);
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .info-block:hover {
+      transform: scale(1.02);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    #dateTime {
+      font-size: 1rem;
+      color: #333;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      font-size: 1rem;
+      font-weight: 600;
+      background: linear-gradient(to right, #5a67d8, #667eea);
+      color: #fff;
+      border: none;
+      border-radius: 50px;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(102, 126, 234, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      transform: scale(1.07);
+      box-shadow: 0 6px 20px rgba(90, 103, 216, 0.5);
+    }
+
+    .floating-img {
+      position: fixed;
+      opacity: 0.85;
+      z-index: 0;
+      pointer-events: none;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.15));
+    }
+
+    .floating-top-left {
+      top: 20px;
+      left: 20px;
+      width: 250px;
+      animation: floatTop 5s ease-in-out infinite;
+    }
+
+    .floating-bottom-right {
+      bottom: 20px;
+      right: 20px;
+      width: 100px;
+      animation: floatBottom 5s ease-in-out infinite;
+    }
+
+    @keyframes floatTop {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(2deg); }
+    }
+
+    @keyframes floatBottom {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(10px) rotate(-2deg); }
+    }
+    @keyframes bgZoom {
+  0%, 100% {
+    background-size: 100% 100%;
+  }
+  50% {
+    background-size: 105% 105%;
+  }
+}
+.magic-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 25px;
+  height: 25px;
+  border: 2px solid #3182ce;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease, background-color 0.2s ease, width 0.2s, height 0.2s, border-color 0.3s ease;
+  z-index: 9999;
+}
+
+.magic-cursor.hovered {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(49, 130, 206, 0.15);
+  border-color: #63b3ed;
+  transition: all 0.2s ease;
+}
+body {
+  cursor: none; /* or default or pointer or any image-based cursor */
+}
+
+* {
+  cursor: url('your-old-cursor.png'), auto;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Optional Floating decorations -->
+  <img src="decor1.gif" class="floating-img floating-top-left" alt="floating decor">
+  <img src="decor2.gif" class="floating-img floating-bottom-right" alt="floating decor">
+
+  <div class="container" id="welcomeBox">
+    <h1>Welcome Back!</h1>
+    <div id="dateTime"></div>
+    <p>You’ve successfully logged in. Ready to crush your tasks?</p>
+
+    <div class="info-block">
+      <h3 style="color:#111; margin-bottom:10px;">About Our Website</h3>
+      <p style="color:#333;">This To-Do app helps you stay productive by managing tasks efficiently. Built with HTML, CSS, and JavaScript for a fast, smooth experience.</p>
+    </div>
+
+    <a href="todo.html" class="btn">Go to To-Do List</a>
+  </div>
+  <div class="magic-cursor"></div>
+
+
+  <script>
+    // Show real-time date and time
+    function updateDateTime() {
+      const now = new Date();
+      const dateTimeStr = now.toLocaleString('en-IN', {
+        weekday: 'short',
+        year: 'numeric',
+        month: 'short',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+      });
+      document.getElementById("dateTime").textContent = "🕒 " + dateTimeStr;
+    }
+
+    setInterval(updateDateTime, 1000);
+    updateDateTime(); // Initial call
+
+    // Entrance animation
+    window.addEventListener('load', () => {
+      document.getElementById("welcomeBox").style.opacity = "1";
+    });
+  const cursor = document.querySelector('.magic-cursor');
+
+  document.addEventListener('mousemove', (e) => {
+    cursor.style.top = e.clientY + 'px';
+    cursor.style.left = e.clientX + 'px';
+  });
+
+  const interactiveElements = document.querySelectorAll('button, a, input[type="submit"], .logout, .delete-btn');
+
+  interactiveElements.forEach(el => {
+    el.addEventListener('mouseenter', () => cursor.classList.add('hovered'));
+    el.addEventListener('mouseleave', () => cursor.classList.remove('hovered'));
+  });
+
+  </script>
+
+</body>
+</html>

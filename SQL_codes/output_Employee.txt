@@ -1,0 +1,137 @@
+
+Table EMPLOYEE created.
+
+Name      Null? Type         
+--------- ----- ------------ 
+FNAME           VARCHAR2(15) 
+MINIT           CHAR(1)      
+LNAME           VARCHAR2(15) 
+SSN             CHAR(9)      
+BDATE           DATE         
+ADDRESS         VARCHAR2(30) 
+SEX             CHAR(1)      
+SALARY          NUMBER(10,2) 
+SUPER_SSN       CHAR(9)      
+DNO             NUMBER       
+
+Table EMPLOYEE altered.
+
+Name      Null? Type         
+--------- ----- ------------ 
+FNAME           VARCHAR2(15) 
+MINIT           CHAR(1)      
+LNAME           VARCHAR2(15) 
+SSN             CHAR(9)      
+BDATE           DATE         
+ADDRESS         VARCHAR2(30) 
+SEX             CHAR(1)      
+SALARY          NUMBER(10,2) 
+SUPER_SSN       CHAR(9)      
+DNO             NUMBER       
+PHONE_NO        CHAR(20)     
+
+Table EMPLOYEE altered.
+
+Name       Null? Type         
+---------- ----- ------------ 
+FNAME            VARCHAR2(15) 
+MINIT            CHAR(1)      
+LNAME            VARCHAR2(15) 
+SSN              CHAR(9)      
+BDATE            DATE         
+ADDRESS          VARCHAR2(30) 
+SEX              CHAR(1)      
+SALARY           NUMBER(10,2) 
+SUPER_SSN        CHAR(9)      
+DNO              NUMBER       
+PHONE_NO         CHAR(20)     
+BONUS            NUMBER(7)    
+EXPERIENCE       NUMBER(5)    
+
+Table EMPLOYEE altered.
+
+Name       Null? Type         
+---------- ----- ------------ 
+FNAME            VARCHAR2(15) 
+MINIT            CHAR(1)      
+LNAME            VARCHAR2(15) 
+SSN              CHAR(9)      
+BDATE            DATE         
+ADDRESS          VARCHAR2(30) 
+SEX              CHAR(1)      
+SALARY           NUMBER(10,2) 
+SUPER_SSN        CHAR(9)      
+DNO              NUMBER       
+BONUS            NUMBER(7)    
+EXPERIENCE       NUMBER(5)    
+
+Table EMPLOYEE altered.
+
+Name       Null? Type         
+---------- ----- ------------ 
+FNAME            VARCHAR2(25) 
+MINIT            CHAR(1)      
+LNAME            VARCHAR2(15) 
+SSN              CHAR(9)      
+BDATE            DATE         
+ADDRESS          VARCHAR2(30) 
+SEX              CHAR(1)      
+SALARY           NUMBER(10,2) 
+SUPER_SSN        CHAR(9)      
+DNO              NUMBER       
+BONUS            NUMBER(7)    
+EXPERIENCE       NUMBER(5)    
+
+Table EMPLOYEE altered.
+
+Name       Null? Type         
+---------- ----- ------------ 
+FNAME            VARCHAR2(25) 
+MINIT            CHAR(1)      
+LNAME            VARCHAR2(15) 
+SSN              CHAR(9)      
+BDATE            DATE         
+LOCATION         VARCHAR2(30) 
+SEX              CHAR(1)      
+SALARY           NUMBER(10,2) 
+SUPER_SSN        CHAR(9)      
+DNO              NUMBER       
+BONUS            NUMBER(7)    
+EXPERIENCE       NUMBER(5)    
+
+Table renamed.
+
+Name       Null? Type         
+---------- ----- ------------ 
+FNAME            VARCHAR2(25) 
+MINIT            CHAR(1)      
+LNAME            VARCHAR2(15) 
+SSN              CHAR(9)      
+BDATE            DATE         
+LOCATION         VARCHAR2(30) 
+SEX              CHAR(1)      
+SALARY           NUMBER(10,2) 
+SUPER_SSN        CHAR(9)      
+DNO              NUMBER       
+BONUS            NUMBER(7)    
+EXPERIENCE       NUMBER(5)    
+
+Table EMPLOYEE1 truncated.
+
+Name       Null? Type         
+---------- ----- ------------ 
+FNAME            VARCHAR2(25) 
+MINIT            CHAR(1)      
+LNAME            VARCHAR2(15) 
+SSN              CHAR(9)      
+BDATE            DATE         
+LOCATION         VARCHAR2(30) 
+SEX              CHAR(1)      
+SALARY           NUMBER(10,2) 
+SUPER_SSN        CHAR(9)      
+DNO              NUMBER       
+BONUS            NUMBER(7)    
+EXPERIENCE       NUMBER(5)    
+
+Table EMPLOYEE1 dropped.
+

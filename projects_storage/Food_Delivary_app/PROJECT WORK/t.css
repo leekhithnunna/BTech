@@ -1,0 +1,60 @@
+
+
+.top_cat
+{
+    border: 0px solid black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.top_cat_pro
+{
+    border: 0px solid rgb(248, 6, 6);
+    width: 300px;
+    height: 280px;
+    float: left;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.4),0 6px 20px 0 rgba(0,0,0,0.35);
+    transition: transform 1s;
+}
+
+.top_cat_pro:hover
+{
+   transform:scale(1.05);
+}
+
+.top_cat_pro img
+{
+   width: 100%;
+   height: 80%;
+}
+
+.checked
+{
+    color:white;
+    font-size: 15px;
+    
+}
+
+.starr
+{
+    border:0px solid black;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    background-color: skyblue;
+    width: 35px;
+    height: 10px;
+    border: 0px solid green;
+    padding: 5px;
+    margin: 2px;
+    text-align: center;
+}
+
+.title p
+{
+   text-align: center;
+   font-size: 15px;
+}

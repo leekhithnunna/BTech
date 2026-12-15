@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="website icon"; type="png" href="icon.png"/>
+    <link rel="website icon" type="png" href="icon.png"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>NutriFlex - Funfacts</title>
+    <style>
+        /* Universal styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    transition: all 0.3s ease;
+}
+
+/* Body */
+body {
+  background: linear-gradient(145deg, rgb(255, 252, 252), rgb(252, 252, 253));
+  height: 100vh;
+  overflow:scroll ;
+}
+
+/* Universal styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(45deg, #333, #555);
+    color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 2s ease-in-out;
+}
+
+header .title {
+    font-size: 2.5em;
+    animation: textGlow 2s infinite alternate;
+    flex: 1;
+}
+
+header .search-container {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: center;
+}
+
+header .search-container input[type="text"] {
+    padding: 8px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+header .search-container button {
+    padding: 10px 10px;
+    font-size: 22px;
+    border: none;
+    background-color: #ff5733;
+    color: #fff;
+    border-radius: 1 5px 5px 1;
+    cursor: pointer;
+}
+
+header .search-container button:hover {
+    background-color: #e04e2a;
+}
+
+header .search-container button i {
+    font-size: 18px;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+    animation: slideIn 1s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes textGlow {
+    from { text-shadow: -2px 2px 0 #000, 2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000; }
+    to { text-shadow: -2px 2px 10px #ff5733, 2px 2px 10px #ff5733, 2px -2px 10px #ff5733, -2px -2px 10px #ff5733; }
+}
+
+@keyframes gradientBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-100px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+/* Main content */
+main {
+    padding: 20px;
+    animation: slideIn 1s ease-in-out;
+}
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    margin-bottom: 20px; /* Adjust margin as needed */
+}
+.center-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Adjust as needed */
+}
+
+.center-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Or use 'cover' or 'fill' depending on your preference */
+}
+article {
+    padding: 10px; /* Adjust padding as needed */
+    background-color: #fff; /* Background color */
+    margin-bottom: 20px; /* Adjust margin as needed */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Box shadow for depth */
+}
+article p {
+    color: #151414; /* Paragraph text color */
+    margin-bottom: 20px; /* Adjust margin as needed */
+}
+/* Animations */
+@keyframes gradientBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+/* Footer */
+footer {
+    background: linear-gradient(45deg, #333, #555);
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(45deg, #ff5733, #f208cf, #0a0ef7);
+    transform: translateX(-50%);
+    animation: slideInColor 5s infinite linear;
+}
+
+footer .footer-content {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+footer .social-icons {
+    margin: 20px 0;
+}
+
+footer .social-icons a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 24px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .social-icons a:hover {
+    color: #ff5733;
+    transform: scale(1.1);
+}
+
+footer .social-icons a i {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+footer p {
+    margin: 20px 0 0;
+    font-size: 14px;
+}
+
+/* Button styles */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: #f208cf;
+    color: rgb(7, 230, 246);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+button::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    border-radius: 5px;
+    background: radial-gradient(circle, rgba(255,255,255,0.4) 20%, transparent 20%);
+    background-position: center;
+    transform: scale(10, 10);
+    opacity: 0;
+    transition: transform 0.5s, opacity 1s;
+}
+
+button:active::after {
+    transform: scale(0, 0);
+    opacity: 1;
+    transition: 0s;
+}
+
+/* Form input styles */
+input[type="text"], input[type="email"], textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #fa05b1;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 10px;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+    border-color: #0a0ef7;
+    box-shadow: 0 0 10px rgba(10, 14, 247, 0.5), inset 0 0 5px rgba(10, 14, 247, 0.5);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.service form {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.service form:hover {
+    transform: translateY(-5px);
+}
+
+/* Articles section */
+.articles {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.article {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: calc(33.33% - 20px);
+    flex-basis: 300px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.article h3 {
+    color: #333;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.article h3:hover {
+    color: #ff5733;
+}
+
+.article p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.article img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.article img:hover {
+    transform: scale(1.1);
+}
+
+/* Top right button */
+#topRightButton {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: #f208cf;
+    color: rgb(7, 230, 246);
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#topRightButton:hover {
+    background-color: #45a049;
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#topRightButton:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-100px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes textGlow {
+    from { text-shadow: -2px 2px 0 #000, 2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000; }
+    to { text-shadow: -2px 2px 10px #ff5733, 2px 2px 10px #ff5733, 2px -2px 10px #ff5733, -2px -2px 10px #ff5733; }
+}
+
+@keyframes slideInColor {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes gradientBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Footer hover effects */
+footer .social-icons a:hover {
+    color: #ff5733;
+    transform: scale(1.1);
+}
+/* Mouse effect*/
+:root {
+  --glow-rgb: 239 42 201;
+}
+.glow-point {
+  position: absolute;
+  box-shadow: 0rem 0rem 1.2rem 0.6rem rgb(var(--glow-rgb));
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  z-index: 2;
+  color: white;
+  font-size: 1rem;
+  animation-duration: 1500ms;
+  animation-fill-mode: forwards;
+  pointer-events: none;
+}
+
+@keyframes fall-1 {
+  0% {
+    transform: translate(0px, 0px) rotateX(45deg) rotateY(30deg) rotateZ(0deg) scale(0.25);
+    opacity: 0;
+  }
+  
+  5% {
+    transform: translate(10px, -10px) rotateX(45deg) rotateY(30deg) rotateZ(0deg) scale(1);
+    opacity: 1;
+  }
+  
+  100% {
+    transform: translate(25px, 200px) rotateX(180deg) rotateY(270deg) rotateZ(90deg) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes fall-2 {
+  0% {
+    transform: translate(0px, 0px) rotateX(-20deg) rotateY(10deg) scale(0.25);
+    opacity: 0;
+  }
+  
+  10% {
+    transform: translate(-10px, -5px) rotateX(-20deg) rotateY(10deg) scale(1);
+    opacity: 1;
+  }
+  
+  100% {
+    transform: translate(-10px, 160px) rotateX(-90deg) rotateY(45deg) scale(0.25);
+    opacity: 0;
+  }
+}
+
+@keyframes fall-3 {
+  0% {
+    transform: translate(0px, 0px) rotateX(0deg) rotateY(45deg) scale(0.5);
+    opacity: 0;
+  }
+  
+  15% {
+    transform: translate(7px, 5px) rotateX(0deg) rotateY(45deg) scale(1);
+    opacity: 1;
+  }
+  
+  100% {
+    transform: translate(20px, 120px) rotateX(-180deg) rotateY(-90deg) scale(0.5);
+    opacity: 0;
+  }
+}
+    </style>
+</head>
+<body>
+<!-- Header with Title and Search Bar -->
+<header>
+    <div class="title">NutriFlex - Funfacts</div>
+    <div class="search-container">
+        <input type="text" placeholder="Search...">
+        <button type="submit"><i class="fa fa-search"></i></button>
+    </div>
+</header>
+<!-- Main Content -->
+<h1>Are Fortified Children’s Breakfast Cereals Just Candy? </h1>
+<h4> Written By Michael Greger M.D. FACLM • March 7, 2024 <br>
+    Last updated: March 7, 2024 • 3 min read </h4>
+    <img width="800" height="400" src="2-breakfast-cereal.jpg" alt="break fast">
+    <article>
+    <p> The industry responds to the charge that breakfast cereals are too sugary.</p>
+    </article>
+    <article>
+        <p> In 1941, the American Medical Association’s Council on Foods and Nutrition was presented with a new product, Vi-Chocolin, a vitamin-fortified chocolate bar, “offered ostensibly as a specialty product of high nutritive value and of some use in medicine, but in reality intended for promotion to the public as a general purpose confection, a vitaminized candy.” Surely, something like that couldn’t happen today, right? Unfortunately, that’s the sugary cereal industry’s business model.</p>
+        </article>
+    <article>
+    <p> As I discuss in my video Are Fortified Kids’ Breakfast Cereals Healthy or Just Candy?, nutrients are added to breakfast cereals “as a marketing gimmick to “create an aura of healthfulness…If those nutrients were added to soft drinks or candy, would we encourage kids to consume them more often?” Would we feed our kids Coke and Snickers for breakfast? We might as well spray cotton candy with vitamins, too. As one medical journal editorial read, “Adding vitamins and minerals to sugary cereals…is worse than useless. The subtle message accompanying such products is that it is safe to eat more.”</p>
+    </article>
+    <article>
+    <p>General Mills’ “Grow up strong with Big G kids’ cereals” ad campaign featured products like Lucky Charms, Trix, and Cocoa Puffs. That’s like the dairy industry promoting ice cream as a way to get your calcium. Kids who eat presweetened breakfast cereals may get more than 20 percent of their daily calories from added sugar, as you can see below and at 1:28 in my video. </p>
+    </article>
+    <article>
+    <p>Most sugar in the American diet comes from beverages like soda, but breakfast cereals represent the third largest food source of added sugars in the diets of children and adolescents, wedged between candy and ice cream. On a per-serving basis, there is more added sugar in a cereal like Frosted Flakes than there is in frosted chocolate cake, a brownie, or even a frosted donut, as you can see below and at 1:48 in my video. </p>
+    </article>
+    <article>
+    <p>Kellogg’s and General Mills argue that breakfast cereals only contribute a “relatively small amount” of sugar to the diets of children, less than soda, for example. “This is a perfect example of the social psychology phenomenon of ‘diffusion of responsibility.’ This behavior is analogous to each restaurant in the country arguing that it should not be required to ban smoking because it alone contributes only a tiny fraction to Americans’ exposure to secondhand smoke.” In fact, “each source of added sugar…should be reduced.”</p>
+    </article>
+    <article>
+    <p>The industry argues that most of their cereals have less than 10 grams of sugar per serving, but when Consumer Reports measured how much cereal youngsters actually poured for themselves, they were found to serve themselves about 50 percent more than the suggested serving size for most of the tested cereals. The average portion of Frosted Flakes they poured for themselves contained 18 grams of sugar, which is 4½ teaspoons or 6 sugar packets’ worth. It’s been estimated that a “child eating one serving per day of a children’s cereal containing the average amount of sugar would consume nearly 1,000 teaspoons of sugar in a year.”</p>
+    </article>
+    <article>
+    <p>General Mills offers the “Mary Poppins defense,” arguing that those spoonsful of sugar can “help the medicine go down” and explaining that “if sugar is removed from bran cereal, it would have the consistency of sawdust.” As you can see below and at 3:17 in my video, a General Mills representative wrote that the company is presented “with an untenable choice between making our healthful foods unpalatable or refraining from advertising them.” If it can’t add sugar to its cereals, they would be unpalatable? If one has to add sugar to a product to make it edible, that should tell us something. That’s a characteristic of so-called ultra-processed foods, where you have to pack them full of things like sugar, salt, and flavorings “to give flavor to foods that have had their [natural] intrinsic flavors processed out of them and to mask any unpleasant flavors in the final product.” </p>
+    </article>
+    <article>
+    <p>The president of the Cereal Institute argued that without sugary cereals, kids might not eat breakfast at all. (This is similar to dairy industry arguments that removing chocolate milk from school cafeterias may lead to students “no longer purchasing school lunch.”) He also stressed we must consider the alternatives. As Kellogg’s director of nutrition once put it: “I would suggest that Fruit [sic] Loops as a snack are much better than potato chips or a sweet roll.” You know there’s a problem when the only way to make your product look good is to compare it to Pringles and Cinnabon.</p>
+    </article>
+    <article>
+    <p>Want a healthier option? Check out my video Which Is a Better Breakfast: Cereal or Oatmeal?.</p>
+    </article>
+    <article>
+        <p>For more on the effects of sugar on the body and if you like these more politically charged videos see the related posts below.</p>
+        </article>
+        <article>
+            <p>Finally, for some additional videos on cereal, see Kids’ Breakfast Cereals as Nutritional Façade and Ochratoxin in Breakfast Cereals.</p>
+            </article>
+    <hr>
+    <footer>
+    <div class="footer-content">
+        <div class="social-icons">
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2024 NutriFlex and Fitness Solutions. All rights reserved.</p>
+    </div>
+</footer>
+<script>
+    let start = new Date().getTime();
+
+const originPosition = { x: 0, y: 0 };
+
+const last = {
+  starTimestamp: start,
+  starPosition: originPosition,
+  mousePosition: originPosition
+}
+
+const config = {
+  starAnimationDuration: 1500,
+  minimumTimeBetweenStars: 250,
+  minimumDistanceBetweenStars: 75,
+  glowDuration: 75,
+  maximumGlowPointSpacing: 10,
+  colors: ["249 146 253", "252 254 255"],
+  sizes: ["1.4rem", "1rem", "0.6rem"],
+  animations: ["fall-1", "fall-2", "fall-3"]
+}
+
+let count = 0;
+  
+const rand = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min,
+      selectRandom = items => items[rand(0, items.length - 1)];
+
+const withUnit = (value, unit) => `${value}${unit}`,
+      px = value => withUnit(value, "px"),
+      ms = value => withUnit(value, "ms");
+
+const calcDistance = (a, b) => {
+  const diffX = b.x - a.x,
+        diffY = b.y - a.y;
+  
+  return Math.sqrt(Math.pow(diffX, 2) + Math.pow(diffY, 2));
+}
+
+const calcElapsedTime = (start, end) => end - start;
+
+const appendElement = element => document.body.appendChild(element),
+      removeElement = (element, delay) => setTimeout(() => document.body.removeChild(element), delay);
+
+const createStar = position => {
+  const star = document.createElement("span"),
+        color = selectRandom(config.colors);
+  
+  star.className = "star fa-solid fa-sparkle";
+  
+  star.style.left = px(position.x);
+  star.style.top = px(position.y);
+  star.style.fontSize = selectRandom(config.sizes);
+  star.style.color = `rgb(${color})`;
+  star.style.textShadow = `0px 0px 1.5rem rgb(${color} / 0.5)`;
+  star.style.animationName = config.animations[count++ % 3];
+  star.style.starAnimationDuration = ms(config.starAnimationDuration);
+  
+  appendElement(star);
+
+  removeElement(star, config.starAnimationDuration);
+}
+
+const createGlowPoint = position => {
+  const glow = document.createElement("div");
+  
+  glow.className = "glow-point";
+  
+  glow.style.left = px(position.x);
+  glow.style.top = px(position.y);
+  
+  appendElement(glow)
+  
+  removeElement(glow, config.glowDuration);
+}
+
+const determinePointQuantity = distance => Math.max(
+  Math.floor(distance / config.maximumGlowPointSpacing),
+  1
+);
+
+const createGlow = (last, current) => {
+  const distance = calcDistance(last, current),
+        quantity = determinePointQuantity(distance);
+  
+  const dx = (current.x - last.x) / quantity,
+        dy = (current.y - last.y) / quantity;
+  
+  Array.from(Array(quantity)).forEach((_, index) => { 
+    const x = last.x + dx * index, 
+          y = last.y + dy * index;
+    
+    createGlowPoint({ x, y });
+  });
+}
+
+const updateLastStar = position => {
+  last.starTimestamp = new Date().getTime();
+
+  last.starPosition = position;
+}
+
+const updateLastMousePosition = position => last.mousePosition = position;
+
+const adjustLastMousePosition = position => {
+  if(last.mousePosition.x === 0 && last.mousePosition.y === 0) {
+    last.mousePosition = position;
+  }
+};
+
+const handleOnMove = e => {
+  const mousePosition = { x: e.clientX, y: e.clientY }
+  
+  adjustLastMousePosition(mousePosition);
+  
+  const now = new Date().getTime(),
+        hasMovedFarEnough = calcDistance(last.starPosition, mousePosition) >= config.minimumDistanceBetweenStars,
+        hasBeenLongEnough = calcElapsedTime(last.starTimestamp, now) > config.minimumTimeBetweenStars;
+  
+  if(hasMovedFarEnough || hasBeenLongEnough) {
+    createStar(mousePosition);
+    
+    updateLastStar(mousePosition);
+  }
+  
+  createGlow(last.mousePosition, mousePosition);
+  
+  updateLastMousePosition(mousePosition);
+}
+
+window.onmousemove = e => handleOnMove(e);
+
+window.ontouchmove = e => handleOnMove(e.touches[0]);
+
+document.body.onmouseleave = () => updateLastMousePosition(originPosition);
+  </script>
+</body>
+</html>

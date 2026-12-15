@@ -1,0 +1,29 @@
+<html>
+    <head> 
+        <title> To find the Factioral </title>
+    </head>
+    <body>
+        <br>
+        <br>
+        <input type="text" name="no." id="num" placeholder="Enter the value"> <br> <br>
+        <button onclick="find()"> Give </button> <br> <br>
+        <p id="out"> </p>
+    </body>
+    <script>
+        function find()
+        {
+            var n, i, fact = 1;
+            n = document.getElementById("num").value;
+            if(n == 0){
+                document.getElementById("out").innerHTML = "Factorial is 1";
+            }
+            else{
+                for(i = 1; i <= n; i++)
+                {
+                    fact = fact * i;
+                }
+                document.getElementById("out").innerHTML = "Factorial is " + fact;
+            }
+        }
+    </script>
+</html>

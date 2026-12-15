@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="website icon"; type="png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRem63gfg0-lU7-F4UX7KCOiVXkv7Zr26hQuDPj3InLAQ&s"/>
+    <title>Second & Third</title>
+    <style>
+        .container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #0adfee;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #f40a0a;
+}
+
+input[type="text"] {
+    padding: 10px;
+    margin-right: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background-color: #f208cf;
+            color: rgb(7, 230, 246);
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+}
+button:hover {
+            background-color: #45a049; 
+        }
+        
+        button:active {
+            transform: translateY(1px); 
+        }
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+    border-bottom: 1px solid #1ccb82;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+table,td,th{
+text-align:center;
+border:2px solid black;
+border-collapse:collapse;
+padding:10px;
+}
+body{
+    background-color: bisque;
+}
+input[type="text"] {
+            padding: 10px; 
+            font-size: 16px; 
+            border: 1px solid #fa05b1;
+            border-radius: 5px;
+            outline: none;
+        }
+        
+        input[type="text"]:focus {
+            border-color: #0a0ef7;
+            box-shadow: 0 0 5px rgba(248, 4, 4, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 style="color: antiquewhite;"> Workout Managment </h1>
+        <h2>Table Operations</h2>
+        <table id="myTable">
+            <thead>
+                <tr>
+                    <th>Which part</th>
+                    <th>How Long</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Table rows will be dynamically added here -->
+            </tbody>
+        </table>
+        <button onclick="addRow()">Add Row</button>
+        <button onclick="deleteRow()">Delete Row</button>
+        <button onclick="clearTable()">Clear Table</button>
+        
+        <h2>List Operations</h2>
+        <input type="text" id="itemInput" placeholder="Enter item...">
+        <button onclick="addItem()">Add Item</button>
+        <button onclick="deleteItem()">Delete Item</button>
+        <button onclick="clearList()">Clear List</button>
+        <ul id="itemList">
+            <!-- List items will be dynamically added here -->
+        </ul>
+    </div>
+
+    <script>
+        function addRow() {
+    var table = document.getElementById("myTable").getElementsByTagName('tbody')[0];
+    var newRow = table.insertRow(table.rows.length);
+
+    var cell1 = newRow.insertCell(0);
+    var cell2 = newRow.insertCell(1);
+
+    cell1.innerHTML = "<input type='text' placeholder='Task'>";
+    cell2.innerHTML = "<input type='text' placeholder='Duration'>";
+}
+
+function deleteRow() {
+    var table = document.getElementById("myTable").getElementsByTagName('tbody')[0];
+    if (table.rows.length > 0) {
+        table.deleteRow(-1); // Delete the last row
+    }
+}
+
+function clearTable() {
+    var table = document.getElementById("myTable").getElementsByTagName('tbody')[0];
+    table.innerHTML = ""; // Clear all rows
+}
+
+function addItem() {
+    var input = document.getElementById("itemInput");
+    var inputValue = input.value.trim();
+
+    if (inputValue !== "") {
+        var list = document.getElementById("itemList");
+        var listItem = document.createElement("li");
+        listItem.textContent = inputValue;
+        list.appendChild(listItem);
+        input.value = "";
+    } else {
+        alert("Please enter an item!");
+    }
+}
+
+function deleteItem() {
+    var list = document.getElementById("itemList");
+    var items = list.getElementsByTagName("li");
+    if (items.length > 0) {
+        list.removeChild(items[items.length - 1]); // Delete the last item
+    } else {
+        alert("List is already empty!");
+    }
+}
+
+function clearList() {
+    var list = document.getElementById("itemList");
+    list.innerHTML = ""; // Clear all items
+}
+
+    </script>
+</body>
+</html>

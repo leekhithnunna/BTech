@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitNest: Home Workouts</title>
+    <link rel="website icon"; type="png" href="doumble.png"/>
+    <style>
+        body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:aliceblue;
+}
+
+header {
+    background-color: #ff6f00;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+}
+
+.workout-section, .challenge-section {
+    margin-bottom: 20px;
+}
+
+.workout-item, .challenge-item {
+    background-color: white;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #333333;
+}
+
+h3 {
+    color: #007bff;
+}
+
+footer {
+    background-color: #333333;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+        .colorful-button:hover {
+            background-color: #45a049; /* Darker green */
+        }
+        .GFG {
+      color: #F4D03F;
+	  font-size:3.2vw;
+      text-shadow: -2px 2px 0 #000,
+                   2px 2px 0 #000,
+                   2px -2px 0 #000,
+                   -2px -2px 0 #000;
+        }
+        .button-container {
+    position: fixed; 
+    top: 0;
+    right: 0;
+    padding: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-left: 5px; 
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+.login-btn {
+    background-color: rgb(206, 206, 7);
+    color: white;
+}
+
+.signup-btn {
+    background-color: rgb(206, 206, 7);
+    color: white;
+}
+button:hover {
+    opacity: 0.9;
+}
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1 class="GFG">Home Workout Routines & Challenges</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#fullbody">Full Body</a></li>
+            <li><a href="#core">Core Crunch</a></li>
+            <li><a href="#tasks">Workout Tasks</a></li>
+            <li><a href="#push">Push-Ups</a></li>
+        </ul>
+    </nav>
+    <iframe src="iframe.html" style="border:none;" title="Welcome" height="400px" width="100%"></iframe>
+    <main>
+        <section class="workout-section">
+            <h2 style="color: orange" id="home">Workout Routines</h2>
+            <div class="workout-list">
+                <article class="workout-item">
+                    <a href="fullbody.html">
+                    <h3 id="fullbody">Full Body Blast</h3>
+                    </a>
+                    <audio controls>
+                        <source src="Fullbody.ogg" type="audio/ogg">
+                        <source src="Fullbody.mp3" type="audio/mpeg">
+                      </audio>
+                    <p>20-minute high-intensity interval training (HIIT) to work your entire body without any equipment.</p>
+                </article>
+                <article class="workout-item">
+                    <a href="CoreCrunch.html">
+                    <h3 id="core">Core Crunch</h3>
+                    </a>
+                    <audio controls>
+                        <source src="Core.ogg" type="audio/ogg">
+                        <source src="Core.mp3" type="audio/mpeg">
+                      </audio>
+                    <p>15-minute intense core workout focusing on abs, obliques, and lower back.</p>
+                </article>
+                <!-- Add more workout items here -->
+            </div>
+        </section>
+        <section class="challenge-section">
+            <h2 style="color: orange">Fitness Challenges</h2>
+            <div class="challenge-list">
+                <article class="challenge-item">
+                    <a href="30days.html">
+                    <h3 id="tasks">7-Day Workout Challenge</h3>
+                    </a> 
+                    <audio controls>
+                        <source src="30 days.ogg" type="audio/ogg">
+                        <source src="30 days.mp3" type="audio/mpeg">
+                      </audio>
+                    <p>Challenge yourself to complete a set number of squats each day for 30 days, gradually increasing the count.</p>
+                </article>
+                <article class="challenge-item">
+                    <a href="pushup.html">
+                    <h3 id="push">Push-Up Pro</h3> </a>
+                    <audio controls>
+                        <source src="Pushup.ogg" type="audio/ogg">
+                        <source src="Pushup.mp3" type="audio/mpeg">
+                      </audio>
+                    <p>A 30-day challenge to increase the number of push-ups you can do in one go. Perfect for building upper body strength.</p>
+                </article>
+                <!-- Add more challenge items here -->
+            </div>
+        </section>
+    </main>
+    <form action="gymlogin.html">
+        <div class="button-container">
+            <button class="login-btn">Login</button>
+        </form>
+        
+        <form action="signup.html">
+            <button class="signup-btn">Signup</button>
+        </form>
+        </div>
+    <footer>
+        <p>&copy; 2024 FitNest: Home Workouts App</p>
+    </footer>
+</body>
+</html>

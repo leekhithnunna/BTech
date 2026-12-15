@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskMaster</title>
+  <link rel="website icon"; type="png" href="top.png"/>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to top right, #f0f4f8, #ffffff);
+      padding: 40px 20px;
+      color: #1a202c;
+      display: flex;
+      justify-content: center;
+      transition: background 0.4s ease-in-out;
+    }
+
+    .container {
+      background: rgba(245, 245, 245, 0.95);
+      border: 1px solid #d3d3d3;
+      border-radius: 16px;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+      padding: 30px;
+      max-width: 720px;
+      width: 100%;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .dark-toggle {
+      background: transparent;
+      border: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      color: #2d3748;
+    }
+
+    .dark-toggle:hover {
+      color: #3182ce;
+    }
+
+    .logout {
+      font-size: 1.6rem;
+      cursor: pointer;
+      padding: 6px 12px;
+      border-radius: 50%;
+      transition: all 0.3s ease;
+      transform: rotate(0deg);
+      color: #2d3748;
+    }
+
+    .logout:hover {
+      background: #e2e8f0;
+      transform: rotate(90deg) scale(1.1);
+    }
+
+    h1 {
+      font-weight: bold;
+      color: #2d3748;
+    }
+
+    .welcome {
+      color: #4a5568;
+      margin-bottom: 20px;
+      font-size: 1rem;
+    }
+
+    .input-group {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    select#taskPriority {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1px solid #cbd5e0;
+      border-radius: 8px;
+      background: #f7fafc;
+      transition: all 0.3s ease;
+    }
+
+    input[type="text"]:hover,
+    input[type="date"]:hover,
+    select#taskPriority:hover {
+      background: #edf2f7;
+      border-color: #90cdf4;
+    }
+
+    input[type="text"]:focus,
+    input[type="date"]:focus,
+    select#taskPriority:focus {
+      border-color: #4299e1;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.3);
+    }
+
+    .add-btn {
+      padding: 10px 20px;
+      background-color: #3182ce;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .add-btn:hover {
+      background-color: #2b6cb0;
+      transform: scale(1.05);
+    }
+
+    .filters {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .filters button {
+      padding: 8px 16px;
+      background: #e2e8f0;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .filters button:hover {
+      background-color: #cbd5e0;
+      transform: scale(1.05);
+    }
+
+    .filters button.active {
+      background-color: #63b3ed;
+      color: white;
+      box-shadow: 0 2px 6px rgba(99, 179, 237, 0.4);
+    }
+
+    .clear-all {
+      color: #e53e3e;
+      background: none;
+      border: none;
+      margin-left: auto;
+    }
+
+    .task-list {
+      list-style: none;
+    }
+
+    .task-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      border-radius: 10px;
+      background: white;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.03);
+      margin-bottom: 12px;
+    }
+
+    .task-item.completed .desc {
+      text-decoration: line-through;
+      color: #a0aec0;
+    }
+
+    .desc {
+      flex: 1;
+      padding-left: 10px;
+      font-size: 1rem;
+      color: #2d3748;
+    }
+
+    .date {
+      font-size: 0.85rem;
+      color: #718096;
+      margin-left: 12px;
+    }
+
+    .priority {
+      font-size: 0.85rem;
+      padding-left: 8px;
+      font-weight: bold;
+    }
+
+    .priority-High {
+      color: #e53e3e;
+    }
+
+    .priority-Medium {
+      color: #d69e2e;
+    }
+
+    .priority-Low {
+      color: #38a169;
+    }
+
+    .delete-btn {
+      background: transparent;
+      border: none;
+      font-size: 1.2rem;
+      color: #e53e3e;
+      cursor: pointer;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .delete-btn:hover {
+      color: #c53030;
+      transform: scale(1.2) rotate(15deg);
+    }
+
+    #error {
+      color: #e53e3e;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+
+    #taskCount {
+      transition: all 0.4s ease-in-out;
+      font-size: 1rem;
+    }
+
+    /* Dark Mode */
+    body.dark {
+      background: #1a202c;
+      color: #f7fafc;
+    }
+
+    body.dark .container {
+      background: #2d3748;
+      border-color: #4a5568;
+    }
+
+    body.dark input,
+    body.dark select {
+      background: #4a5568;
+      color: #edf2f7;
+      border-color: #718096;
+    }
+
+    body.dark .task-item {
+      background: #4a5568;
+      color: white;
+    }
+
+    body.dark .filters button {
+      background: #718096;
+      color: white;
+    }
+
+    .magic-cursor {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 25px;
+      height: 25px;
+      border: 2px solid #3182ce;
+      border-radius: 50%;
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition: transform 0.1s ease, background-color 0.2s ease, width 0.2s, height 0.2s, border-color 0.3s ease;
+      z-index: 9999;
+    }
+
+    .magic-cursor.hovered {
+      width: 40px;
+      height: 40px;
+      background-color: rgba(49, 130, 206, 0.15);
+      border-color: #63b3ed;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>TaskMaster</h1>
+      <div class="header-right">
+        <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+        <a href="login.html" class="logout" title="Logout">&#x21B7;</a>
+      </div>
+    </div>
+
+    <p class="welcome">Welcome back, Leekhith Nunna</p>
+    <p id="error"></p>
+
+    <div class="input-group">
+      <input type="text" id="taskDesc" placeholder="What needs to be done?" />
+      <input type="date" id="taskDate" />
+      <select id="taskPriority">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button class="add-btn" onclick="addTask()">+ Add Task</button>
+    </div>
+
+    <div class="filters">
+      <button class="active" onclick="setFilter('all')" id="allBtn">All</button>
+      <button onclick="setFilter('active')" id="activeBtn">Active</button>
+      <button onclick="setFilter('completed')" id="completedBtn">Completed</button>
+      <button onclick="clearCompleted()">Clear Completed</button>
+      <button onclick="clearAll()" class="clear-all">Clear All</button>
+    </div>
+
+    <ul class="task-list" id="taskList"></ul>
+    <p id="taskCount"></p>
+  </div>
+
+  <div class="magic-cursor"></div>
+  <script>
+    let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+let filter = localStorage.getItem("filter") || "all";
+let darkMode = localStorage.getItem("darkMode") === "true";
+
+if (darkMode) document.body.classList.add("dark");
+
+function addTask() {
+  const desc = document.getElementById("taskDesc").value.trim();
+  const date = document.getElementById("taskDate").value;
+  const priority = document.getElementById("taskPriority").value;
+  const error = document.getElementById("error");
+
+  if (!desc || !date) {
+    error.textContent = "Please enter both task description and due date.";
+    return;
+  }
+
+  error.textContent = "";
+  tasks.push({ desc, date, completed: false, priority });
+  saveTasks();
+  document.getElementById("taskDesc").value = "";
+  document.getElementById("taskDate").value = "";
+  renderTasks();
+}
+
+function renderTasks() {
+  const list = document.getElementById("taskList");
+  list.innerHTML = "";
+
+  let filtered = tasks.filter(t => {
+    if (filter === "all") return true;
+    if (filter === "active") return !t.completed;
+    if (filter === "completed") return t.completed;
+  });
+
+  // Sort by due date (ascending)
+  filtered.sort((a, b) => new Date(a.date) - new Date(b.date));
+
+  filtered.forEach((t, i) => {
+    const li = document.createElement("li");
+    li.className = "task-item";
+    if (t.completed) li.classList.add("completed");
+
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.checked = t.completed;
+    checkbox.onclick = () => toggleComplete(i);
+
+    const desc = document.createElement("span");
+    desc.className = "desc";
+    desc.textContent = t.desc;
+
+    const date = document.createElement("span");
+    date.className = "date";
+    date.textContent = new Date(t.date).toLocaleDateString();
+
+    const priority = document.createElement("span");
+    priority.className = "priority priority-" + t.priority;
+    priority.textContent = ` [${t.priority}]`;
+
+    const del = document.createElement("button");
+    del.innerHTML = "🗑️";
+    del.className = "delete-btn";
+    del.onclick = () => deleteTask(i);
+
+    li.append(checkbox, desc, priority, date, del);
+    list.appendChild(li);
+  });
+
+  document.getElementById("taskCount").textContent =
+    `${tasks.filter(t => !t.completed).length} tasks remaining`;
+}
+
+function toggleComplete(index) {
+  tasks[index].completed = !tasks[index].completed;
+  saveTasks();
+  renderTasks();
+}
+
+function deleteTask(index) {
+  tasks.splice(index, 1);
+  saveTasks();
+  renderTasks();
+}
+
+function clearCompleted() {
+  tasks = tasks.filter(t => !t.completed);
+  saveTasks();
+  renderTasks();
+}
+
+function clearAll() {
+  if (confirm("Are you sure you want to delete all tasks?")) {
+    tasks = [];
+    saveTasks();
+    renderTasks();
+  }
+}
+
+function setFilter(f) {
+  filter = f;
+  localStorage.setItem("filter", f);
+  document.querySelectorAll(".filters button").forEach(btn => btn.classList.remove("active"));
+  document.getElementById(f + "Btn").classList.add("active");
+  renderTasks();
+}
+
+function toggleDarkMode() {
+  document.body.classList.toggle("dark");
+  darkMode = document.body.classList.contains("dark");
+  localStorage.setItem("darkMode", darkMode);
+}
+
+function saveTasks() {
+  localStorage.setItem("tasks", JSON.stringify(tasks));
+}
+
+renderTasks();
+setFilter(filter);
+
+// Magic Cursor
+const cursor = document.querySelector(".magic-cursor");
+document.addEventListener("mousemove", (e) => {
+  cursor.style.top = e.clientY + "px";
+  cursor.style.left = e.clientX + "px";
+});
+document.querySelectorAll("button, a, input, select").forEach(el => {
+  el.addEventListener("mouseenter", () => cursor.classList.add("hovered"));
+  el.addEventListener("mouseleave", () => cursor.classList.remove("hovered"));
+});
+  </script>
+</body>
+</html>

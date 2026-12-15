@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+body{
+         background-color:brown;
+    line-height: 1.5;
+    font-family: font-family: 'Poppins', sans-serif;
+}
+
+*
+{padding: 0;
+margin: 0;
+font-family: 'Poppins', sans-serif;
+
+}
+nav
+{
+    flex:1;
+    text-align: right;
+    margin-right: 50px;
+    font-size: 30px;
+    color:rgb(143, 143, 13);
+    z-index: 1;
+    
+}
+
+nav ul li
+{
+    list-style: none;
+    display: inline-block;
+    padding-left: 30px;
+    
+
+}
+
+a
+{
+    text-decoration: none;
+    color: black;
+    text-align: right;
+    color: white;
+    text-transform: bold;
+}
+   
+.heading
+{
+    text-align: left;
+    padding: 2.5rem 0;
+    margin-left: 13rem;
+}
+
+.heading span
+{
+    font-size: 3.5rem;
+    background:rgb(143, 143, 13);
+    color: rgb(97, 17, 107);
+    border-radius: .5rem;
+    padding: .2rem 1rem;
+
+}
+
+.heading span.space 
+{
+    background: none;
+}
+
+.navigation
+{   
+    text-align: right;
+    margin-right: 9rem;
+    font-size: 30px;
+    
+    display: flex;
+    flex-wrap: wrap;
+    padding-right:1rem ;
+    float: right;
+}
+
+.book .r1
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.book .r1 .image
+{
+    flex: 1 1 40rem;
+}
+
+.book .r1 .image img{
+    width: 100%;
+}
+
+.book .r1 form
+{   
+    margin-right: 50px;
+    margin-left: 20px;
+    flex: 1 1 30rem;
+    padding: 2rem;
+    box-shadow: 0 1rem 2rem black;
+    border-radius: 0.5rem;
+}
+
+.book .r1 form .inputBox
+{
+    padding: 0.5rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.book .r1 form .inputBox input
+{
+    width: 100%;
+    padding: 1rem;
+    font-size:1.2rem;
+    border: 0.5rem solid cadetblue 0.1;
+    color:#333;
+    background-color:rgb(143, 143, 13);
+    text-transform: none;
+}
+
+
+.btn
+{
+    color: blanchedalmond;
+    background-color: cadetblue;
+    padding: .5rem 2rem;
+    text-align: center;
+    font-size: 30px;
+    cursor: pointer;
+    
+}
+
+.btn:hover
+{
+    background-color: blanchedalmond;
+    color:cadetblue;
+    transition: 0.4s;
+}
+
+.inputBox select
+{
+    padding: 1rem;
+    width: 100%;
+    font-size: large;
+    background-color:rgb(143, 143, 13);
+    cursor: pointer;
+}
+
+.formconf{
+    padding: 5rem;
+    width: fit-content;
+    font-size: 1.5rem;
+    color:rgb(119, 101, 29);
+    text-align: center;
+    
+    background-color: rgb(122, 79, 86);
+    border-radius: 1rem soli
+    d #b10707;
+    
+}
+
+.CENTERAL
+{
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    position: absolute;
+}
+
+.CENTERAL button
+{
+    background-color: rgb(104, 128, 129);
+    padding: 1.5rem;
+    border-radius: 50%;
+    border-color: cadetblue;
+    font-size: 1rem;
+    color: blanchedalmond;
+    float: left;
+    margin-left:5.5rem;
+    cursor: pointer;
+}
+
+.CENTERAL button:hover
+{
+    background-color:rgb(224, 6, 231);
+    color:  rgb(11, 2, 92);
+    transition: 0.4s;
+}
+
+.CENTERAL h1
+{
+    color: rgb(104, 128, 129);
+    text-align: center;
+}
+
+@media print
+{
+    body *{
+        visibility: hidden;
+    }
+
+    .print-container, .print-container * {
+
+        visibility: visible;
+
+    }
+}
+
+.container2
+{
+    margin: auto;
+}
+
+.row1{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer
+{
+    box-sizing: border-box;
+   color:cadetblue;
+   background-color: black;
+   padding: 70px 0;
+}
+
+
+
+.footer-col
+{  
+    width: 20%;
+    padding:0 2.5%;
+
+}
+
+.footer-col h4{
+    color:rgb(59, 101, 102);
+    padding-bottom: 1.5rem;
+    position: relative;
+    font-size: 1.5rem;
+
+}
+
+.footer-col h4::before{
+    content:"";
+    position: absolute;
+    left: 0;
+    bottom: 20px;
+    background-color: cadetblue;
+    height:2px;
+    box-sizing: border-box;
+    width:50px;
+}
+
+.footer-col ul{
+    list-style: none;
+}
+
+.footer-col ul li a
+{
+    color:cadetblue;
+    transition: all 0.3s ease ;
+
+}
+
+.footer-col ul li a:hover{
+    color: rgb(41, 79, 80);
+    padding-left: 10px;
+}
+
+.footer-col .social-links a{
+   display: inline-block;
+    height:40px;
+    width:40px;
+    background-color: cadetblue;
+    color:blanchedalmond;
+    border-radius: 50%;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    
+    
+}
+
+.footer-col .social-links i{
+
+    line-height: 40px;
+    text-align:center;
+    transition: all 0.5s ease;
+}
+
+
+.footer-col .social-links a:hover{
+
+    color:cadetblue;
+    background-color: blanchedalmond;
+}
+i
+{
+    font-size: 1.5rem;
+}
+

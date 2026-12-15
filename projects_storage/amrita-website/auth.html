@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login & Signup - Amrita</title>
+  <link rel="website icon"; type="png" href="icon.png"/>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: url('background.gif') no-repeat center center fixed;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      width: 420px;
+      height: 550px;
+      perspective: 1200px;
+      position: relative;
+    }
+
+    input[type="radio"] {
+      display: none;
+    }
+
+    .card {
+      width: 100%;
+      height: 100%;
+      transition: transform 1s;
+      transform-style: preserve-3d;
+      position: relative;
+    }
+
+    #signup:checked ~ .card {
+      transform: rotateY(180deg);
+    }
+
+    .side {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      padding: 40px 30px;
+      border-radius: 16px;
+      background-color: rgba(255, 255, 255, 0.96);
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      backface-visibility: hidden;
+    }
+
+    .side h2 {
+      text-align: center;
+      color: #004080;
+      margin-bottom: 20px;
+      font-size: 26px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="tel"] {
+      padding: 14px;
+      border: 1.5px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      transition: all 0.3s ease;
+    }
+
+    input:focus {
+      border-color: #004080;
+      box-shadow: 0 0 10px rgba(0, 64, 128, 0.2);
+      outline: none;
+    }
+
+    .submit-btn {
+      background-color: #004080;
+      color: white;
+      border: none;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .submit-btn:hover {
+      background-color: #002c5e;
+      transform: scale(1.05);
+    }
+
+    label.toggle {
+      text-align: center;
+      margin-top: 18px;
+      font-size: 14px;
+    }
+
+    label.toggle span {
+      color: #0077cc;
+      cursor: pointer;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    label.toggle span:hover {
+      color: #004080;
+      text-decoration: underline;
+    }
+
+    .back {
+      transform: rotateY(180deg);
+    }
+
+    .checkbox-label {
+      font-size: 14px;
+      color: #444;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hidden radio buttons to control flip -->
+    <input type="radio" name="flip" id="signin" checked>
+    <input type="radio" name="flip" id="signup">
+
+    <!-- Flip Card -->
+    <div class="card">
+      <!-- Sign In -->
+      <div class="side front">
+        <h2>Sign In</h2>
+        <form action="index.html" method="get">
+          <input type="email" placeholder="Email" required />
+          <input type="password" placeholder="Password" required minlength="6" />
+          <button type="submit" class="submit-btn">Login</button>
+        </form>
+        <label class="toggle" for="signup">Don't have an account? <span>Sign up</span></label>
+      </div>
+
+      <!-- Sign Up -->
+      <div class="side back">
+        <h2>Sign Up</h2>
+        <form action="https://formsubmit.co/leekhithnunna369@gmail.com" method="POST">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="Full Name" placeholder="Full Name" required />
+          <input type="email" name="Email" placeholder="Email" required />
+          <input type="tel" name="Phone" placeholder="Phone Number" pattern="[0-9]{10}" required />
+          <input type="password" name="Password" placeholder="Password" required minlength="6" />
+          <input type="password" name="Confirm Password" placeholder="Confirm Password" required minlength="6" />
+          <label class="checkbox-label">
+            <input type="checkbox" required /> I agree to the terms
+          </label>
+          <button type="submit" class="submit-btn">Register</button>
+        </form>
+        <label class="toggle" for="signin">Already have an account? <span>Sign in</span></label>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

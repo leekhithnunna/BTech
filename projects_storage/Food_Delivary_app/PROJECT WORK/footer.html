@@ -1,0 +1,111 @@
+<div class="footer">
+    <div class="container2">
+        <div class="row1">
+            <div class="footer-col" >
+                <h4>ORDER NOW</h4>
+                <ul>
+                    <li> <a href="#"> BURGER</a></li>
+                    <li> <a href="#"> PIZZA</a></li>
+                    <li> <a href="#"> CHICKEN BURGER</a></li>
+                    <li> <a href="#"> CHICKEN PIZZA</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col"  >
+                <h4>About us</h4>
+                <p>what i have to write</p>
+            </div>
+
+            <div class="footer-col"  >
+                <h4>Contact us</h4>
+                <ul>
+                    <li> <a href="#"> ANU F-69 / anu69svnit@gmail.com </a></li>
+                    <li> <a href="#"> ESWAR F-67 / eswar67svnit@gmail.com </a></li>
+                    <li> <a href="#"> SACHIN F-64/ sachin64svnit@gmail.com </a></li>
+                    <li> 9704830865</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>FOLLOW US</h4>
+                <div class="social-links">
+                    <a href="#"> <i class="fab fa-facebook-f"></i> </a>
+                    <a href="#"> <i class="fab fa-instagram"></i> </a>
+                    <a href="#"> <i class="fab fa-twitter"></i> </a>
+                    <a href="#"> <i class="fab fa-linkedin-in"></i> </a>
+                </div>    
+
+                <br>
+
+                <div class="signup">
+                    <h4>Sign Up for a Order</h4>
+                    <p>Sign up for our mailing list to get latest updates and offers.</p>
+                    <div class="subscribe">
+                        <br>
+                        <form name="myform" onsubmit="return validation()">
+                            <table>
+                                <tr>
+                                    <td><input type="text" class="form-control" id="email" name="email" placeholder="Enter your email"></td>
+                                    <td><input type="submit" value="SUBSCRIBE"></td>
+                                </tr>
+                            </table>
+                        </form>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<script>
+    function formvalidation() {
+        var name = document.forms["myform"]["name"];
+        var place = document.forms["myform"]["place"];
+        var ordertype = document.forms["myform"]["ordertype"];
+        var date = document.forms["myform"]["date"];
+    
+        var orders = document.forms["myform"]["orders"];
+        if (name.value == "") {
+            window.alert(" please enter your name.");
+            name.focus();
+            return false;
+        }
+        if (place.value == "") {
+            window.alert(" please enter your place");
+            place.focus();
+            return false;
+        }
+        if (ordertype.value == "") {
+            window.alert("please select your order");
+            ordertype.focus();
+            return false;
+        }
+        if (date.value == "") {
+            window.alert(" please select your date.");
+            date.focus();
+            return false;
+        }
+        
+        if (orders.value == "") {
+            window.alert(" please select number of orderplaced.");
+            orders.focus();
+            return false;
+        }
+        if ((name.value != "") && (place.value != "") && (ordertype.value != "") && (arrival.value != "") && (guests.value != "")) {
+            window.alert(" your orders are confirmed. you get a copy to your mail THANK YOU!");
+            return true;
+        }
+    }
+</script>
+<script>
+    function validation() {
+        var name = document.forms["myform"]["email"];
+        if(email.value != ""){
+            window.alert(" your email is succesfully subscribed");
+            return false;
+        }else {
+            window.alert(" please enter your email to subscribe");
+            return false;
+        }
+    }
+</script>

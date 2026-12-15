@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="icon.png">
+    <style>
+        .container {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+        }
+
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .gallery-item {
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #fafafa;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+        }
+
+        .caption {
+            padding: 10px;
+            font-size: 14px;
+            color: #333;
+            background-color: #f0f0f0;
+        }
+
+        .back-button-container {
+            margin: 20px;
+            text-align: center;
+        }
+
+        .back-button {
+            text-decoration: none;
+            background-color: #003366;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .upload-section {
+            margin-top: 50px;
+            padding: 20px;
+            background-color: #e6f0ff;
+            border: 1px solid #b3d1ff;
+            border-radius: 8px;
+        }
+
+        .upload-section input[type="file"] {
+            margin-top: 10px;
+        }
+
+        .fake-upload-preview {
+            margin-top: 20px;
+        }
+
+        .fake-upload-preview img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .highlight-section {
+            margin-top: 50px;
+            padding: 20px;
+            background-color: #fff8e1;
+            border-left: 6px solid #ffcc00;
+        }
+
+        .highlight-section em {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Gallery - Amrita College</h1>
+    </header>
+    
+    <nav>
+    <a href="index.html">
+        <span class="icon">🏠</span>
+        <span class="label">Home</span>
+    </a>
+    <a href="academics.html">
+        <span class="icon">🎓</span>
+        <span class="label">Academics</span>
+    </a>
+    <a href="admission.html">
+        <span class="icon">📝</span>
+        <span class="label">Admission</span>
+    </a>
+    <a href="gallery.html">
+        <span class="icon">🖼️</span>
+        <span class="label">Gallery</span>
+    </a>
+</nav>
+
+    <div class="back-button-container">
+        <a href="index.html" class="back-button">← Back to Home</a>
+    </div>
+
+    <div class="container">
+        <h2>Campus Life at Amrita</h2>
+        <p>At Amrita Vishwa Vidyapeetham, we believe learning thrives both in and out of the classroom. From late-night hackathons to vibrant cultural fests, here's a look at the energy and creativity that defines our student life.</p>
+
+        <div class="gallery-container">
+            <div class="gallery-item">
+                <img src="campus1.jpg" alt="Campus View 1">
+                <div class="caption">Morning view of the academic block</div>
+            </div>
+            <div class="gallery-item">
+                <img src="campus2.jpg" alt="Campus View 2">
+                <div class="caption">Peaceful gardens around the hostels</div>
+            </div>
+            <div class="gallery-item">
+                <img src="event.jpg" alt="Cultural Event">
+                <div class="caption">Annual cultural fest celebrations</div>
+            </div>
+            <div class="gallery-item">
+                <img src="sports.jpg" alt="Sports Day">
+                <div class="caption">Inter-departmental cricket finals</div>
+            </div>
+            <div class="gallery-item">
+                <img src="labs.jpg" alt="Computer Labs">
+                <div class="caption">State-of-the-art AI and ML labs</div>
+            </div>
+            <div class="gallery-item">
+                <img src="library.jpg" alt="Library">
+                <div class="caption">Modern digital library & study zone</div>
+            </div>
+        </div>
+
+        <div class="upload-section">
+            <h3>Want to add your own memory?</h3>
+            <p>Upload your photo to contribute to our digital gallery (for demo purposes only).</p>
+            
+            <form>
+                <label for="photoUpload">Select Photo:</label><br>
+                <input type="file" id="photoUpload" name="photoUpload" accept="image/*">
+                <div class="fake-upload-preview">
+                    <p><strong>Preview:</strong></p>
+                    <img src="your-upload-preview.jpg" alt="Your Uploaded Memory (simulated)">
+                    <p style="margin-top: 8px; color: #555;">Your image has been added to the gallery (simulation).</p>
+                </div>
+            </form>
+        </div>
+
+        <div class="highlight-section">
+            <h3>Throwback Highlights 📸</h3>
+            <p><em>"Some memories never fade — they live on in photos, laughter, and hearts. We’re proud of every smile, every win, every late-night idea, and every friend made here."</em></p>
+        </div>
+    </div>
+</body>
+</html>

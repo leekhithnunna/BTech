@@ -1,0 +1,41 @@
+class A: 0.0.0.0 to 127.255.255.255
+class B: 128.0.0.0 to 191.255.255.255
+class C: 192.0.0.0 to 223.255.255.255
+
+class_computerC: 192.168.0.2(starts) -- 192.168.0.1
+class_computerB: 172.16.0.2(starts) -- 172.16.0.1
+
+
+from PC to PC: cropper cross cables(------)
+from switch to switch: cropper cross cables(------)
+
+11.0.0.0: Network
+11.0.0.1: Default
+11.0.0.2 to 11.0.0.(inf): class A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+C
+16, 17, 18

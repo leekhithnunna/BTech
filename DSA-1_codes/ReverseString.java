@@ -1,0 +1,14 @@
+public class ReverseString {
+    public static String reverse(String str) {
+        if (str.isEmpty())
+            return str;
+        else
+            return reverse(str.substring(1)) + str.charAt(0);
+    }
+
+    public static void main(String[] args) {
+        String original = "Leekhith Nunna";
+        System.out.println("Original string: " + original);
+        System.out.println("Reversed string: " + reverse(original));
+    }
+}

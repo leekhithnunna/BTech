@@ -1,0 +1,30 @@
+<html>
+    <head> 
+        <title> Squaring and Cubing </title>
+    </head>
+    <body> 
+        <input type="text" name="a" id="num" placeholder="Enter the value"> <br> <br>
+        <button onclick="find()"> Give </button> <br> <br>
+        <p id="out"> </p>
+        <script> 
+        function find()
+        {
+            a = document.getElementById("num").value;
+            document.getElementById("out").innerHTML = "Squre of given number is: " + square(a);
+            document.getElementById("out").innerHTML = "Cube of given number is: " + cube(a);
+            function square(k)
+            {
+                var s;
+                s = k*k;
+                return s;
+            }
+            function cube(k)
+            {
+                var c;
+                c = k*k*k;
+                return c;
+            }
+        }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7-Day Workout Challenge</title>
+    <link rel="website icon"; type="png" href="doumble.png"/>
+    <style>
+    body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.challenge-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: wheat;
+}
+
+    </style>
+</head>
+<body style="background-color: aliceblue;">
+
+    <h1 style="background-color: orange;color: yellow;">7-Day Workout Challenge</h1>
+<p style="text-align: center"> Tick the checkboxes according to the day of working out</p>
+    <form id="squatChallengeForm">
+        <div class="challenge-container">
+            <div class="day" id="day1">
+                <label for="day1Checkbox">Day 1</label>
+                <input type="checkbox" id="day1Checkbox" name="day1">
+            </div>
+            <div class="day" id="day2">
+                <label for="day2Checkbox">Day 2</label>
+                <input type="checkbox" id="day2Checkbox" name="day2">
+            </div>
+            <div class="day" id="day3">
+                <label for="day3Checkbox">Day 3</label>
+                <input type="checkbox" id="day3Checkbox" name="day3">
+            </div>
+            <div class="day" id="day4">
+                <label for="day4Checkbox">Day 4</label>
+                <input type="checkbox" id="day4Checkbox" name="day4">
+            </div>
+            <div class="day" id="day5">
+                <label for="day5Checkbox">Day 5</label>
+                <input type="checkbox" id="day5Checkbox" name="day5">
+            </div>
+            <div class="day" id="day6">
+                <label for="day6Checkbox">Day 6</label>
+                <input type="checkbox" id="day6Checkbox" name="day6">
+            </div>
+            <div class="day" id="day7">
+                <label for="day7Checkbox">Day 7</label>
+                <input type="checkbox" id="day7Checkbox" name="day7">
+            </div>
+        </div>
+        
+        <button type="submit">Submit</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script>
+    document.getElementById('squatChallengeForm').addEventListener('submit', function(event) {
+    event.preventDefault(); // Prevents form from submitting in the traditional way
+
+    const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+    let allChecked = true;
+
+    checkboxes.forEach(function(checkbox) {
+        if (!checkbox.checked) {
+            allChecked = false;
+        }
+    });
+
+    if (allChecked) {
+        document.getElementById('result').textContent = 'Challenge Completed!';
+    } else {
+        document.getElementById('result').textContent = 'Keep going!';
+    }
+});
+
+    </script> 
+</body>
+</html>

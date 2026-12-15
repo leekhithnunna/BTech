@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Push-up Challenge</title>
+    <link rel="website icon"; type="png" href="doumble.png"/>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .option {
+            margin-bottom: 10px;
+        }
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+.workout-item {
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>How many push-ups can you do ?</h1>
+    <form id="pushupForm">
+        <article class="workout-item">
+        <div class="option">
+            <input type="radio" id="option1" name="pushups" value="0-10" required>
+            <label for="option1">0-10</label>
+        </div>
+        </article>
+        <article class="workout-item">
+        <div class="option">
+            <input type="radio" id="option2" name="pushups" value="10-30" required>
+            <label for="option2">10-30</label>
+        </div>
+    </article>
+        <article class="workout-item">
+        <div class="option">
+            <input type="radio" id="option3" name="pushups" value="30-50" required>
+            <label for="option3">30-50</label>
+        </div>
+        </article>
+        <article class="workout-item">
+        <div class="option">
+            <input type="radio" id="option4" name="pushups" value="50-100" required>
+            <label for="option4">50-100</label>
+        </div>
+        </article>
+        
+        <a href="knee.html" style="display:inline-block;padding:10px;background-color:#007bff;color:white;text-decoration:none;border-radius:5px;">Continue</a>
+    </form>
+</div>
+<footer>
+    <p> Powered by FitNest</p>
+    <p>&copy; 2024 Push-Up Pro Program. All rights reserved.</p>
+</footer>
+</body>
+</html>

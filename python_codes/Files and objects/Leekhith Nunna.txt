@@ -1,0 +1,20 @@
+1. You are curious and engaged in learning and understanding programming concepts, particularly in Python.
+2. You've been working with fundamental concepts like functions, user input, and basic arithmetic operations.
+3. You are keen on correcting and improving your code to ensure it works as intended.
+4. You understand the importance of modular code, as evidenced by your use of an external file (`input.py`) to separate input logic from other code.
+5. You ask clear and specific questions, which is crucial for effective learning and problem-solving in programming.
+6. You seem to be detail-oriented, noticing and wanting to fix even minor errors in your code.
+7. You appreciate concise and correct explanations, as shown by your request for short definitions and straightforward corrections.
+8. You're learning to handle user inputs and process them correctly within your programs.
+9. You recognize the significance of validating inputs, ensuring your code handles edge cases like invalid month values.
+10. You’re exploring Python's built-in functions like `min`, `max`, and `sum`, and understanding their proper usage.
+11. You're becoming familiar with data structures like tuples and dictionaries, understanding their properties and when to use them.
+12. You are learning about the importance of code readability and maintaining a clean, organized codebase.
+13. You're interested in conditional logic, as seen in your exploration of leap year calculations.
+14. You are practicing writing functions that encapsulate specific tasks, making your code more modular and reusable.
+15. You’re aware of the importance of immutability and mutability in data structures, and how it affects your program.
+16. You understand the role of user-defined functions and how they can be used to perform specific tasks within your programs.
+17. You’re open to receiving feedback and willing to make corrections based on that feedback to improve your coding skills.
+18. You're experimenting with combining multiple concepts (like functions and user input) to build more complex programs.
+19. You value learning through doing, which is evident from the practical coding exercises you undertake.
+20. Overall, you exhibit a growth mindset, continuously seeking to learn, understand, and apply new programming concepts.
